@@ -1,7 +1,7 @@
 # MegaStar | Excel for Healthcare Analytics
 
 **Real-World Healthcare Scenarios in STAR Format — In the Age of AI**  
-Urmi K. Doshi | OmKrust Press | Version 1.0 release candidate
+Urmi K. Doshi | OmKrust Press | Version 1.0
 
 These are the companion learning materials for the 7 × 10-inch first edition of Excel for Healthcare Analytics. All records are generated synthetic teaching data; no real patient records are required or permitted in these exercises. Educational measures are not official HEDIS, Stars, risk adjustment, MLR or actuarial reserve calculations.
 
@@ -10,7 +10,7 @@ These are the companion learning materials for the 7 × 10-inch first edition of
 1. Open the appropriate starter workbook below in Excel for Windows. No subscription is needed: every workbook opens in Excel 2016 or later, and the core exercises use features found in Excel 2021, Excel 2024 and Microsoft 365 (see Table 2 in the book). Copilot and Python in Excel need Microsoft 365. Save a separate practice copy. Work through the relevant STAR case, then compare with the corresponding solution and independent reference controls.
 2. Use the [data package](data/MegaStar_V2_Data_Package.zip) or the identical [extracted dataset](data/extracted/README.md), including the generator, data dictionary, case registry, clean and practice CSVs, planted-defect datasets and monthly claim partitions. Do not append raw defect files to clean data. Finance is enterprise-wide; do not mix its totals with the 100-member practice cohort.
 3. Guided practices are hand-entered examples: the [exercise register](guided_practice/V9.0_Guided_Practice_Register.csv) and [93 reference checks](guided_practice/V9.0_Guided_Practice_Reference_Checks.csv) supplement rather than replace the workbook solutions.
-4. Use the [100 AI prompts](ai/MegaStar_V8.4_AI_Starter_Prompts.csv). Keep reviewer reference values out of blind prompts. The [AI benchmark protocol](ai/AI_Benchmark_Protocol.md) and run log contain planned tests, not comparative performance results. The [AI challenge](ai/challenge/README.md) lets you score any assistant on eight tasks with an answer key, the [Excel AI prompt playbook](reference/Excel_AI_prompt_playbook.csv) holds Appendix H’s 60 prompts, and the [platform notes](ai/Platform_notes.md) record current AI products and plans.
+4. Use the [100 AI prompts](ai/MegaStar_V8.4_AI_Starter_Prompts.csv). Keep reviewer reference values out of blind prompts. The [AI benchmark protocol](ai/AI_Benchmark_Protocol.md) and run log contain planned tests. The [AI challenge](ai/challenge/README.md) lets you score any assistant on eight tasks with an answer key, and [our December 2026 Copilot results](ai/challenge/Results_Copilot_2026-12.md) show one completed run; the [Excel AI prompt playbook](reference/Excel_AI_prompt_playbook.csv) holds Appendix H’s 60 prompts, and the [platform notes](ai/Platform_notes.md) record current AI products and plans.
 5. Review the reference CSVs and knowledge-check answers in `reference/`. `reference/page_locators.csv` lists chapter, figure, table and index page numbers for the 206-page print edition. `reference/Healthcare_formula_reference.csv` holds the 120 formulas from Appendix G, ready to copy. Open all formula-example CSVs as text when examining formulas; do not enable or execute untrusted spreadsheet content.
 
 ## Chapter-by-chapter downloads
@@ -46,7 +46,7 @@ Open a chapter folder below to find its individual case map, AI prompts, guided 
 
 ## What is verified
 
-The prior programmatic data, formula and dashboard audits are summarized under `validation/`. All 11 workbooks are byte-for-byte unchanged from V8.5. The 5 dashboards use formula-driven selectors, not native PivotTable slicers. Desktop Excel, native PivotTables and Power Query/Power Pivot refresh, cross-vendor AI benchmark execution, and organization-specific privacy/BAA checks remain open. No native Excel certification, formal HIPAA certification or regulatory measure certification is implied. See [usage notice](USAGE_NOTICE.md) for study and redistribution terms.
+The prior programmatic data, formula and dashboard audits are summarized under `validation/`. All 11 workbooks are byte-for-byte unchanged from V8.5. The 5 dashboards use formula-driven selectors, not native PivotTable slicers. Desktop Excel, native PivotTables and Power Query/Power Pivot refresh, cross-vendor AI comparisons (only Copilot in Excel for the web has been run through the AI challenge), and organization-specific privacy/BAA checks remain open. No native Excel certification, formal HIPAA certification or regulatory measure certification is implied. See [usage notice](USAGE_NOTICE.md) for study and redistribution terms.
 
 ## File integrity
 
