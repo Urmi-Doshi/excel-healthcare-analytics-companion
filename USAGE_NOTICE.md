@@ -1,6 +1,6 @@
 # Usage notice
 
-Copyright © 2026 Urmi K. Doshi / OmKrust Press. All rights reserved.
+Copyright © 2027 Urmi K. Doshi / OmKrust Press. All rights reserved.
 
 **What you may do.** Readers, students and instructors may download, open and use these companion files free of charge for personal study and for teaching, including classroom use and sharing the repository link with students.
 
