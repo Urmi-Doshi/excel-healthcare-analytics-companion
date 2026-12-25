@@ -1,0 +1,115 @@
+﻿Manuscript_table,Function,Purpose and example
+95,SUM,"Total paid dollars
+=SUM(F2:F7)"
+95,AVERAGE,"Mean of numeric observations
+=AVERAGE(F2:F7)"
+95,COUNT,"Count numeric ages
+=COUNT(G2:G7)"
+95,COUNTA,"Count populated identifiers
+=COUNTA(A2:A7)"
+95,COUNTBLANK,"Count empty or empty-text age cells
+=COUNTBLANK(G2:G7)"
+95,MIN / MAX,"Minimum and maximum paid amounts
+=MIN(F2:F7) / =MAX(F2:F7)"
+95,ROUND,"Round displayed PMPM to cents
+=ROUND(140000/300,2)"
+95,ABS,"Magnitude of a variance
+=ABS(80-100)"
+95,SUMIF,"Commercial paid costs
+=SUMIF(C2:C7,""Commercial"",F2:F7)"
+95,SUMIFS,"Paid Medicare records only
+=SUMIFS(F2:F7,C2:C7,""Medicare"",D2:D7,""Paid"")"
+95,COUNTIF,"Count denials
+=COUNTIF(D2:D7,""Denied"")"
+95,COUNTIFS,"Count Medicare denials
+=COUNTIFS(C2:C7,""Medicare"",D2:D7,""Denied"")"
+95,AVERAGEIF,"Average denial elapsed days
+=AVERAGEIF(D2:D7,""Denied"",I2:I7)"
+95,AVERAGEIFS,"Average paid Medicare amount
+=AVERAGEIFS(F2:F7,C2:C7,""Medicare"",D2:D7,""Paid"")"
+95,MINIFS / MAXIFS,"Conditional minimum/maximum
+=MAXIFS(F2:F7,C2:C7,""Medicare"")"
+95,SUBTOTAL,"Visible paid dollars; 109 excludes manually hidden rows
+=SUBTOTAL(109,F2:F7)"
+95,SUMPRODUCT,"Weighted total on PMPM teaching rows; then divide by total exposure
+=SUMPRODUCT(B2:B3,D2:D3) on PMPM"
+96,IF,"Flag denied records
+=IF(D2=""Denied"",""Review"",""OK"")"
+96,Nested IF,"Apply ordered age bands after checking numeric age
+=IF(NOT(ISNUMBER(G2)),""REVIEW"",IF(G2<18,""0-17"",IF(G2<65,""18-64"",""65+"")))"
+96,IFS,"Evaluate rules in order; check missing age first
+=IFS(NOT(ISNUMBER(G2)),""REVIEW"",G2<18,""Child"",G2<65,""Adult"",TRUE,""Senior"")"
+96,AND / OR / NOT,"Combine or invert conditions
+=AND(D2=""Denied"",I2>60)"
+96,IFERROR,"Return a review flag for any formula error
+=IFERROR(140000/0,""REVIEW"")"
+96,IFNA,"Handle missing exact match only
+=IFNA(VLOOKUP(""Unknown"",Plan_Ref!A2:B4,2,FALSE),""REVIEW"")"
+96,ISNUMBER,"Test numeric date or age
+=ISNUMBER(B2)"
+96,ISBLANK,"Test genuinely blank input
+=ISBLANK(B2)"
+96,VLOOKUP,"Exact plan-to-segment lookup
+=VLOOKUP(C2,Plan_Ref!$A$2:$B$4,2,FALSE)"
+96,XLOOKUP,"Return matching segment; validate key uniqueness first
+=XLOOKUP(C2,Plan_Ref!$A$2:$A$4,Plan_Ref!$B$2:$B$4,""REVIEW"",0)"
+96,MATCH / XMATCH,"Find relative position of exact key
+=MATCH(C2,Plan_Ref!A2:A4,0)"
+96,INDEX,"Retrieve segment from a position
+=INDEX(Plan_Ref!B2:B4,1)"
+96,INDEX + MATCH,"Lookup without fixed column index; validate key uniqueness
+=INDEX(Plan_Ref!$B$2:$B$4,MATCH(C2,Plan_Ref!$A$2:$A$4,0))"
+97,TRIM / CLEAN,"Remove common extra spaces and control characters
+=TRIM(CLEAN("" P001 ""))"
+97,LEFT / RIGHT / MID,"Extract defined identifier segments
+=LEFT(""P001"",1)"
+97,LEN,"Check identifier length
+=LEN(""000123"")"
+97,SUBSTITUTE,"Replace a known delimiter
+=SUBSTITUTE(""P001|F041"",""|"",""-"")"
+97,CONCAT / TEXTJOIN,"Build composite text key
+=TEXTJOIN(""|"",TRUE,A2,C2)"
+97,TEXT,"Format date for a key
+=TEXT(E2,""yyyymmdd"")"
+97,VALUE,"Convert true numeric text, not IDs
+=VALUE(""1200"")"
+97,DATE,"Create fixed measurement date
+=DATE(2025,12,31)"
+97,TODAY,"Live as-of date; changes with recalculation
+=TODAY()"
+97,YEAR / MONTH,"Extract reporting year and month
+=YEAR(E2)"
+97,EOMONTH,"Month-end reporting key
+=EOMONTH(E2,0)"
+97,DATEDIF,"Completed years; validate date order
+=DATEDIF(B2,$H$2,""Y"")"
+97,DAYS / subtraction,"Days between valid dates
+=DAYS($H$2,E2)"
+97,NETWORKDAYS,"Inclusive weekdays excluding holidays
+=NETWORKDAYS(B2,C2,$I$2:$I$2) in SLA_Lab"
+98,FILTER,"Return denied source rows
+=FILTER(A2:F7,D2:D7=""Denied"",""None"")"
+98,UNIQUE,"Distinct plan categories
+=UNIQUE(C2:C7)"
+98,SORT / SORTBY,"Order records by paid dollars
+=SORTBY(A2:F7,F2:F7,-1)"
+98,MEDIAN,"Middle paid amount
+=MEDIAN(F2:F7)"
+98,STDEV.S,"Sample standard deviation
+=STDEV.S(F2:F7)"
+98,PERCENTILE.INC,"Illustrative high-cost threshold
+=PERCENTILE.INC(F2:F7,0.9)"
+98,RANK.EQ,"Descending paid-amount rank
+=RANK.EQ(F2,$F$2:$F$7,0)"
+98,LARGE / SMALL,"Largest or smallest observation
+=LARGE(F2:F7,1)"
+98,CORREL,"Linear association between aligned values
+=CORREL(A2:A7,B2:B7) in Forecast_Lab"
+98,FORECAST.LINEAR,"Predict a continuous numeric outcome
+=FORECAST.LINEAR(A8,B2:B7,A2:A7) in Forecast_Lab"
+98,TREND,"Linear fitted or predicted values
+=TREND(B2:B7,A2:A7,7) in Forecast_Lab"
+98,FORECAST.ETS,"Seasonal forecast with regular timeline
+Use an appropriate long time series; see Chapter 8."
+98,LET,"Name intermediate calculation
+=LET(cost,140000,mm,300,cost/mm)"

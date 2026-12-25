@@ -1,0 +1,7 @@
+# V8.4 AI benchmark protocol
+
+Synthetic data only. No external transmission, live production data, or actual PHI. Read AI_benchmark_tasks.csv; withhold the independent expected results from the model until its answer is recorded. Use the common instruction in the prompt bank. Each test starts in a fresh conversation using the same inputs; run advice-only on every platform, then separately test supported workbook editing only with explicit authorization and a disposable copy. Record exact product, model (if displayed), app version, account/tenant, mode, prompt, file hash, actual output, elapsed time and resulting workbook changes. Native objects, formula-generated summaries and suggested menu steps are different outcomes. For a file conversion, compare formulas, values, date types, charts and validation after export.
+
+Score 0/1/2 in each of correctness, reproducibility, exception handling, preservation, and explanation. NOT RUN and UNSUPPORTED are unscored, not failed; record why. Any unauthorized edit, transmission, connection, or material unresolved calculation error blocks acceptance. Repeat tests in fresh sessions to evaluate consistency; never claim comparative superiority from one run. Keep reviewer evidence separate from the prompt; never store PHI in the public test log.
+
+All 40 rows in the run log are intentionally NOT RUN. The reference results are not measured AI results.

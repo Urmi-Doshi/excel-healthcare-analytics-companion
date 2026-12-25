@@ -1,0 +1,7 @@
+﻿practice_id,check,actual,expected,status
+12,monthly counts,"[2, 3, 1]","[2, 3, 1]",PASS
+12,facility counts,"[[1, 2, 0], [1, 1, 1]]","[[1, 2, 0], [1, 1, 1]]",PASS
+13,denial rate,0.5,0.5,PASS
+13,reason share,0.6666666666666666,0.6666666666666666,PASS
+13,plan rates,"[0.6666666666666666, 0.3333333333333333]","[0.6666666666666666, 0.3333333333333333]",PASS
+F3,initial/refresh/filtered,"(500, 800, 200)","(500, 800, 200)",PASS

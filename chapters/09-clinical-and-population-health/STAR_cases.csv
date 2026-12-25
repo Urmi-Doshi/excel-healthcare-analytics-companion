@@ -1,0 +1,4 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+18,9,30-day readmissions,Encounters,Same-member unplanned return; full 30-day follow-up
+19,9,Ambulatory access,Appointments,No-shows / noncancelled; wait time
+20,9,High-risk population,Members; Risk; Pharmacy_Claims,Segment by flags and demo weights; PDC optional

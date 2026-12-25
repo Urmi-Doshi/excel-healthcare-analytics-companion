@@ -1,0 +1,17 @@
+Dataset,Full,Practice
+Members,5000,100
+Eligibility,60000,1200
+Providers,250,250
+Facilities,50,50
+Medical_Claims,50000,1040
+Pharmacy_Claims,20000,400
+Encounters,5000,101
+Appointments,10000,209
+Quality,10000,200
+Risk,5000,100
+Denials,3000,51
+Finance,36,36
+Experience,2000,35
+Reference,5,5
+Providers_Raw,251,251
+Claims_Raw,50001,1041

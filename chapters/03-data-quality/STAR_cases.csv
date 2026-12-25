@@ -1,0 +1,3 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+4,3,Provider directory cleaning,Providers_Raw; Providers,"Flag duplicate, blank specialty, padded name"
+5,3,Potential duplicate claims,Claims_Raw; Medical_Claims,Flag one duplicate; quarantine missing date/unmatched provider

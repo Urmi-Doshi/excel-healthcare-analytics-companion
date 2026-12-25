@@ -1,0 +1,4 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+12,27,Create a dashboard with reconciled source totals,27,"A $300, 10%; B $200, 6%; All $225, 5/70 = 7.14%. The selector changes the KPI panel, not the chart.",Reference results checked separately; native Excel and AI execution pending
+12,28,Challenge a plausible AI-generated narrative,28,"Combined PMPM $225, not $250. Combined denial rate 10% is numerically correct (10/100), while unweighted plan denial rate is 14.44%. The 10% statement needs an auditable formula, not automatic rejection.",Reference results checked separately; native Excel and AI execution pending
+12,F4,Run a reproducible AI formula challenge,Foundational drill,Plan B denied count 1; paid total $350. Plan C count 0 and sum $0; if a rate is requested with zero eligible claims it must be blank or explicitly not calculable.,Reference results checked separately; native Excel and AI execution pending

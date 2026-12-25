@@ -1,0 +1,6 @@
+﻿practice_id,check,actual,expected,status
+04,review rows,3,3,PASS
+04,duplicate keys,1,1,PASS
+05,raw/flagged/corrected/difference,"(300, 160, 220, 80)","(300, 160, 220, 80)",PASS
+F5,valid ratios,"[100.0, 0.0]","[100, 0]",PASS
+F5,review count,2,2,PASS

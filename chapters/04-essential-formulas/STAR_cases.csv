@@ -1,0 +1,4 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+6,4,Hospital length of stay,Encounters,Date subtraction; mean LOS
+7,4,Utilization rates,Encounters; Eligibility,"Admissions per 1,000 member months, clearly labeled"
+8,4,High-cost members,Medical_Claims; Members,"Aggregate paid by member, sort, threshold"

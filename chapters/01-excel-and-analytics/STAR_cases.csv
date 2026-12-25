@@ -1,0 +1,2 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+1,1,Weighted medical PMPM,Chapter 1 mini-example; Eligibility; Medical_Claims,Weighted PMPM; verify denominator

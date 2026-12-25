@@ -1,0 +1,31 @@
+﻿Manuscript_table,#,Skill group,Healthcare application,Chapter
+93,1,"PivotTables, PivotCharts","Utilization, claims and quality summaries","6, 9–11"
+93,2,"Sort, Filter, Excel Tables",Claims extracts; exception worklists,"2–3, 6"
+93,3,VLOOKUP (exact match),"Provider, member and reference matching","4.8, 5"
+93,4,"SUM, COUNT, COUNTA, AVERAGE","Totals, record counts and LOS","1, 4, 8"
+93,5,"IF, nested IF, IFS","Age bands, denial aging and flags","4.7, 11"
+93,6,"COUNTIF, COUNTIFS","Duplicates, admissions and denials","3–6, 9–11"
+93,7,"SUMIF, SUMIFS","Costs by plan, provider and month","4–5, 10–11"
+93,8,Conditional formatting,"High costs, care gaps and overdue tasks","3, 4.7, 9–11"
+93,9,"Date subtraction, DAYS, DATEDIF","Age, LOS, elapsed days","4.6, 9, 11"
+93,10,"XLOOKUP, IFNA, IFERROR",Match and exception handling,"4.8–4.9, 5"
+93,11,"AND, OR, NOT",Cohort criteria and exclusion logic,"4, 4.7, 10"
+93,12,"AVERAGEIF, AVERAGEIFS",Mean wait time and LOS by cohort,"4.7–4.9, 9"
+93,13,"Percentages, ratios, ROUND, ABS","PMPM, rates, variances and controls","1, 4.8, 8, 11"
+93,14,"TRIM, CLEAN, text extraction",Clean provider names and code fields,"3, 4.8"
+93,15,"Remove Duplicates, Find/Replace, Text to Columns",Clean extracts; preserve source,"3, 4.9"
+94,16,"TODAY, DATE, YEAR, MONTH, EOMONTH, NETWORKDAYS","Reporting dates, service months, SLA","4.6, 4.9, 6"
+94,17,"Charts, trendlines, slicers",Performance trends and filters,"6, 8, 9–11"
+94,18,"INDEX/MATCH, XMATCH",Flexible reference reconciliation,5
+94,19,"COUNTBLANK, ISBLANK, ISNUMBER, LEN",Completeness and type checks,"3, 4, 4.8"
+94,20,"Data validation, absolute references, formula auditing",Controlled input and QA,"2–4, 4.9"
+94,21,Power Query,"Recurring append, merge and refresh",7
+94,22,"MIN, MAX, MEDIAN, MINIFS, MAXIFS","Range, outliers and cohort extrema","4.9, 8"
+94,23,"FILTER, UNIQUE, SORT, SORTBY",Dynamic worklists and distinct lists,"4, 4.9"
+94,24,"FORECAST.LINEAR, FORECAST.ETS, TREND",Volume and cost forecasting,"4.9, 8"
+94,25,"RANK.EQ, LARGE, SMALL, PERCENTILE.INC","High-cost members, provider outliers","4.8, 8"
+94,26,"TEXT, CONCAT, TEXTJOIN, &, VALUE",Composite keys and data conversion,4.8–4.9
+94,27,"SUBTOTAL, SUMPRODUCT",Filtered totals and weighted rates,4.7–4.8
+94,28,"STDEV.S, CORREL, regression, ToolPak","Variation, association, modeling",8
+94,29,"Goal Seek, what-if analysis",Financial and quality target scenarios,"8, 10–11"
+94,30,"Power Pivot, DAX, LET, VBA/Office Scripts",Larger models and automation,"7, 4, 12 preview"

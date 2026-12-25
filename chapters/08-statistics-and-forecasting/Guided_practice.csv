@@ -1,0 +1,3 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+8,16,"Compare mean, median and variation",16,"Mean 5.00, median 3, sample SD 4.53, range 11 and 75th percentile 4 days.",Reference results checked separately; native Excel and AI execution pending
+8,17,Forecast with an honest holdout,17,"Predictions periods 5–7: 140, 150, 160. Holdout errors 5 and 3; linear MAE 4. Last-training-value baseline MAE (15+17)/2 = 16.",Reference results checked separately; native Excel and AI execution pending

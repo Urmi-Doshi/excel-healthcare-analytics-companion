@@ -1,0 +1,6 @@
+﻿figure,caption,asset,source,pixels_w,pixels_h,width_in,height_in,effective_ppi,print_target
+Figure 6.1,Figure 6.1. PivotTable field placement.,N17,Conceptual workflow; not an Excel or AI interface screenshot.,2400,700,5.3,1.55,453,PASS
+Figure 6.2,Figure 6.2. 2025 admissions by month (n = 101).,N18,"Saved MegaStar_V4_Part_II_Solutions.xlsx, C12_Admissions A2:B13. Reference chart, not native PivotChart.",2385,1260,5.3,2.8,450,PASS
+Figure 6.3,Figure 6.3. Denials by reason.,R05,"Saved solution workbook: MegaStar_V4_Part_II_Solutions.xlsx, C13_Denials, columns A, B, rows 2–5. Values reformatted for print; not a native Excel screenshot.",2400,1004,5.3,2.22,453,PASS
+Figure 6.4,Figure 6.4. Filter context and the chart.,N19,Conceptual workflow; not an Excel or AI interface screenshot.,2400,700,5.3,1.55,453,PASS
+Figure 6.5,Figure 6.5. Why rates must be weighted.,N20,Saved Everyday_Lab A2:D7; counts calculated by plan.,2400,940,5.3,2.08,453,PASS

@@ -1,0 +1,4 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+2,02,Census boundary testing,02,"Day 3: S01 and S02 are active; total 2, F01 = 2. Day 4: S02 and S04 are active; total 2, F01 = 1.",Reference results checked separately; native Excel and AI execution pending
+2,03,Enrollment months versus people,03,"A has 3 months and 2 people; B has 2 months and 1 person. Total = 5 member months and 3 distinct people. Months per person: A 1.5, B 2.0.",Reference results checked separately; native Excel and AI execution pending
+2,F1,Import identifiers and preserve data types,Foundational drill,Three IDs of length 5; three valid January 2025 dates; $250 total. The filtered IDs are 00123 and 01230 with $200 paid.,Reference results checked separately; native Excel and AI execution pending

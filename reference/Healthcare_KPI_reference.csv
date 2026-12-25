@@ -1,0 +1,57 @@
+﻿Manuscript_table,Metric,Teaching definition and validation
+99,Medical paid PMPM,"Sum medical paid dollars / sum member months
+Control: Match population, service/payment basis and period; exclude pharmacy unless labeled. Full-month exposure here; never average plan PMPMs."
+99,"Admissions per 1,000 member months","Admission events / member months × 1,000
+Control: One admission per encounter. This is per 1,000 member months, not annual admissions per 1,000 members."
+99,Average LOS,"Sum valid discharge-minus-admission days / valid discharged stays
+Control: Zero-day stays may be valid [53]; define leave days and exclusions."
+99,Census at date,"Count active stays at defined snapshot
+Control: Specify arrival/discharge boundary; not necessarily bed occupancy."
+99,Bed occupancy,"Occupied bed-days / available staffed bed-days
+Control: Same facility, bed type and dates [54]. MegaStar has licensed beds only; not calculable."
+99,30-day readmission proxy,"Eligible index discharges with ≥1 unplanned return on days 1–30 / eligible index discharges
+Control: Same member, complete follow-up, one flag per index; educational, not CMS [32]."
+99,"ED visits per 1,000 member months","Distinct ED visits / member months × 1,000
+Control: Requires a validated ED visit key and visit definition. MegaStar claim rows cannot establish distinct ED visits."
+100,Appointment no-show rate,"No-shows / (completed + no-show visits)
+Control: Exclude cancellations under the example definition."
+100,Average appointment wait,"Sum valid supplied wait days / completed appointments with valid waits
+Control: Missing is not zero; booking timestamps are unavailable in MegaStar, so wait days cannot be reconstructed."
+100,SLA compliance,"Eligible closed cases within target / eligible closed cases
+Control: Define start/end, inclusive workdays, holidays, pauses and target boundary."
+100,Chronic condition prevalence,"Distinct members meeting condition criteria / eligible members
+Control: Define point/period and diagnosis algorithm [55]; MegaStar flags are supplied, not verified diagnoses."
+100,High-cost member rate,"Members at or above threshold / eligible members
+Control: Aggregate dollars per member before classification."
+100,High-risk review rate,"Members with illustrative risk flag / eligible members
+Control: Educational screening only; not a clinical decision."
+100,PDC teaching proxy,"Distinct covered days for a defined therapy / observation days
+Control: Clip intervals, deduplicate days; official PDC overlap and eligibility rules differ [47]."
+101,Preventive care performance,"Met eligible nonexcluded records / eligible nonexcluded records
+Control: Fictional member-measure flags; not a HEDIS implementation [33, 46]."
+101,Care gaps,"Eligible nonexcluded count − met count
+Control: Separate unknown status and exclusions."
+101,Provider scorecard rate,"For one measure: total met / total eligible nonexcluded
+Control: Show counts; no rate for zero denominator; do not pool different measures into a composite."
+101,Denial rate,"Denied unique claims / eligible adjudicated unique claims
+Control: Paid + Denied in MegaStar; distinguish from remittance denial metrics [50]."
+101,Expected-less-paid variance,"Sum expected payment − sum paid amount
+Control: Difference is not proof of recoverability."
+101,AR aging,"Open receivable balances grouped by days from defined aging start
+Control: Requires a ledger, net balance and aging date. MegaStar denial age is not AR [50]."
+101,Budget variance,"Actual cost − budget cost
+Control: Label unfavorable positive for costs; use consistent periods."
+102,Budget variance %,"(Actual − budget) / budget
+Control: Zero budget is review; sign convention matters."
+102,Paid cost ratio proxy,"(Paid medical + paid pharmacy costs) / premium
+Control: Case 26 proxy, not MLR; no incurred adjustments or quality expenses [36–37, 51]."
+102,Illustrative IBNR,"Supplied fictional Demo IBNR additive scenario amount
+Control: Not calculated from claims development. IBNR is not all unpaid claims; do not sum reserve stocks [48–49]."
+102,Educational risk weight,"Sum supplied fictional base and condition weights
+Control: No official RAF; use program- and year-specific models for payment [45, 52, 57]."
+102,Forecast MAE,"Mean absolute error across holdout periods
+Control: Same units and comparable time horizon."
+102,Data completeness,"Required populated fields / required field opportunities
+Control: Specify denominator and treatment of empty text."
+102,Reconciliation difference,"Target total − source total
+Control: Tolerance approved in advance; also test detail-level exceptions."

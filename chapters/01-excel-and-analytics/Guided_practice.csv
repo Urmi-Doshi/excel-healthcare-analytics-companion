@@ -1,0 +1,2 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+1,01,A rate is not an average of rates,01,"A = $300.00; B = $200.00; C is blank. Total exposure is 400, paid is $90,000 and PMPM is $225.00; the unweighted average is $250.00.",Reference results checked separately; native Excel and AI execution pending

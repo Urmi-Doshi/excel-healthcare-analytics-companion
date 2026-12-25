@@ -1,0 +1,6 @@
+Code_Type,Code,Description
+Measure,DEMO_PREVENTIVE,Fictional preventive care proxy; not HEDIS
+Measure,DEMO_CHRONIC,Fictional chronic care proxy; not HEDIS
+Benchmark,READMIT_DEMO,Illustrative 30-day unplanned return; not CMS
+Risk,DEMO_RISK,Illustrative additive weights; not CMS-HCC
+Finance,DEMO_MLR,Paid costs divided by premium; not regulatory MLR

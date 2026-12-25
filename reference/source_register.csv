@@ -1,0 +1,71 @@
+﻿reference,citation,verification_status
+1,"Computer History Museum, Software & Languages timeline. https://www.computerhistory.org/timeline/software-languages/",Source located in V9.2 public research
+2,"Microsoft, Excel in 2025: A Year of Culture, Craft, and Copilot. https://techcommunity.microsoft.com/blog/excelblog/excel-in-2025-a-year-of-culture-craft-and-copilot/4474245",Source located in V9.2 public research
+3,"AFP, 2025 FP&A Benchmarking Survey: Technology & Data. https://www.financialprofessionals.org/training-resources/resources/survey-research-economic-data/Details/afp-fpa-benchmarking-survey-report-technology",Source located in V9.2 public research
+4,"The Business Research Company, Spreadsheet Software Global Market Report 2026. https://www.thebusinessresearchcompany.com/report/spreadsheet-software-global-market-report",Source located in V9.2 public research
+5,"Grand View Research, Healthcare Analytics Market, 2026–2033. https://www.grandviewresearch.com/industry-analysis/healthcare-analytics-market",Source located in V9.2 public research
+6,"Microsoft Support, Excel specifications and limits. https://support.microsoft.com/en-us/excel/excel-specifications-and-limits",Source located in V9.2 public research
+7,"Microsoft Support, Get started with Copilot in Excel. https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel",Prior V8.3/V8.4 documented review retained
+8,"OpenAI Help Center, ChatGPT for Excel and Google Sheets. https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets",Prior V8.3/V8.4 documented review retained
+9,"Anthropic, Use Claude for Excel. https://claude.com/docs/office-agents/excel",Prior V8.3/V8.4 documented review retained
+10,"Google Docs Editors Help, Collaborate with Gemini in Google Sheets. https://support.google.com/docs/answer/14356410",Prior V8.3/V8.4 documented review retained
+11,"Microsoft Marketplace, CoreGPT AI for Excel. https://marketplace.microsoft.com/en-us/product/wa200008989?tab=overview",Prior V8.3/V8.4 documented review retained
+12,"Microsoft Support, Get an Office Add-in for Excel. https://support.microsoft.com/en-us/excel/get-an-office-add-in-for-excel",Source located in V9.2 public research
+13,"HHS OCR, Guidance Regarding Methods for De-identification of PHI. https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html",Prior V8.3/V8.4 documented review retained
+14,"HHS OCR, Guidance on HIPAA & Cloud Computing. https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",Prior V8.3/V8.4 documented review retained
+15,"HHS OCR, Summary of the HIPAA Security Rule. https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html",Prior V8.3/V8.4 documented review retained
+16,"Microsoft Support, Remove hidden data and personal information. https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks",Prior V8.3/V8.4 documented review retained
+17,"Microsoft Learn, HIPAA and HITECH Act. https://learn.microsoft.com/en-us/compliance/regulatory/offering-hipaa-hitech",Prior V8.3/V8.4 documented review retained
+18,"OpenAI Help Center, HIPAA eligible products and functionality. https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality",Prior V8.3/V8.4 documented review retained
+19,"Anthropic Help Center, Business Associate Agreements for Commercial Customers. https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers",Prior V8.3/V8.4 documented review retained
+20,"Google Cloud, HIPAA compliance on Google Cloud and Workspace. https://docs.cloud.google.com/docs/security/compliance/hipaa",Prior V8.3/V8.4 documented review retained
+21,"Microsoft Support, Switch between relative and absolute references. https://support.microsoft.com/en-us/excel/switch-between-relative-and-absolute-references",Source located in V9.2 public research
+22,"Microsoft Support, Find and remove duplicates. https://support.microsoft.com/en-us/excel/find-and-remove-duplicates",Source located in V9.2 public research
+23,"Microsoft Support, TRIM function. https://support.microsoft.com/en-us/excel/functions/trim-function",Source located in V9.2 public research
+24,"Microsoft Support, Create a PivotTable to analyze worksheet data. https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",Source located in V9.2 public research
+25,"Microsoft Support, Refresh PivotTable data. https://support.microsoft.com/en-us/excel/refresh-pivottable-data",Source located in V9.2 public research
+26,"Microsoft Support, Import data from a folder with multiple files (Power Query). https://support.microsoft.com/en-us/excel/import-data-from-a-folder-with-multiple-files-power-query",Source located in V9.2 public research
+27,"Microsoft Support, Merge queries (Power Query). https://support.microsoft.com/en-us/excel/merge-queries-power-query",Source located in V9.2 public research
+28,"Microsoft Support, How Power Query and Power Pivot work together. https://support.microsoft.com/en-us/excel/how-power-query-and-power-pivot-work-together",Source located in V9.2 public research
+29,"Microsoft Support, Create a relationship between tables in Excel. https://support.microsoft.com/en-us/excel/create-a-relationship-between-tables-in-excel",Source located in V9.2 public research
+30,"Microsoft Support, Load the Analysis ToolPak in Excel. https://support.microsoft.com/en-us/excel/load-the-analysis-toolpak-in-excel",Source located in V9.2 public research
+31,"Microsoft Support, STDEV.S function. https://support.microsoft.com/en-us/excel/functions/stdev-s-function",Source located in V9.2 public research
+32,"CMS, Hospital Readmissions Reduction Program. https://www.cms.gov/medicare/quality/value-based-programs/hospital-readmissions",Prior V8.3/V8.4 documented review retained
+33,"NCQA, HEDIS Measures and Technical Resources. https://www.ncqa.org/hedis/measures/",Prior V8.3/V8.4 documented review retained
+34,"CMS, Part C and D Performance Data (year-specific Star Ratings technical notes). https://www.cms.gov/medicare/health-drug-plans/part-c-d-performance-data",Prior V8.3/V8.4 documented review retained
+35,"CMS, 2026 Medicare Advantage and Part D Rate Announcement (risk adjustment context). https://www.cms.gov/newsroom/fact-sheets/2026-medicare-advantage-part-d-rate-announcement",Prior V8.3/V8.4 documented review retained
+36,"CMS, Medical Loss Ratio (commercial market). https://www.cms.gov/marketplace/private-health-insurance/medical-loss-ratio",Prior V8.3/V8.4 documented review retained
+37,"CMS, Medical Loss Ratio (Medicare health and drug plans). https://www.cms.gov/medicare/health-drug-plans/medical-loss-ratio",Prior V8.3/V8.4 documented review retained
+38,Sheetpedia: A 300K-Spreadsheet Corpus for Spreadsheet Intelligence and LLM Fine-Tuning. NeurIPS 2025. https://proceedings.nips.cc/paper_files/paper/2025/hash/90b44265b8eceea76a3d1837d1fb9f48-Abstract-Datasets_and_Benchmarks_Track.html; project: https://github.com/TTtianTT/Sheetpedia,Source located in V9.2 public research
+39,"Microsoft Support, Excel functions (by category). https://support.microsoft.com/en-us/excel/excel-functions-by-category",Source located in V9.2 public research
+40,"Dr Data Insight, Healthcare Data Analyst Course, M3: Tools & Skills. https://www.drdatainsight.com/courses/healthcare-data-analyst-course/m3-tools-skills",Source located in V9.2 public research
+41,"Anthropic Help Center, Release notes (Claude for Excel). https://support.claude.com/en/articles/12138966-release-notes",Source located in V9.2 public research; redirects to Claude changelog
+42,"Google Docs Editors Help, Build or edit entire spreadsheets with Gemini in Sheets. https://support.google.com/docs/answer/16959434",Prior V8.3/V8.4 documented review retained
+43,"HHS OCR, May a HIPAA covered entity or business associate use a cloud service to store or process ePHI? https://www.hhs.gov/hipaa/for-professionals/faq/may-a-hipaa-covered-entity-or-business-associate-use-cloud-service-to-store-or-process-ephi/index.html",Source located in V9.2 public research
+44,"CMS, 2027 Medicare Advantage and Part D Star Ratings. https://www.cms.gov/newsroom/fact-sheets/2027-medicare-advantage-part-d-star-ratings",Prior V8.3/V8.4 documented review retained
+45,"CMS, 2027 Medicare Advantage and Part D Rate Announcement. https://www.cms.gov/newsroom/fact-sheets/2027-Medicare-advantage-part-d-rate-announcement",Prior V8.3/V8.4 documented review retained
+46,"NCQA, Using HEDIS Measures. https://www.ncqa.org/hedis/using-hedis-measures/",Prior V8.3/V8.4 documented review retained
+47,"PQA, Measures and Resources. https://www.pqa.org/measures/measures-resources/",Prior V8.3/V8.4 documented review retained
+48,"Actuarial Standards Board, ASOP No. 5, Incurred Health and Disability Claims. https://www.actuarialstandardsboard.org/asops/incurred-health-and-disability-claims_186/",Prior V8.3/V8.4 documented review retained
+49,"Actuarial Standards Board, Unpaid Claims Liability. https://www.actuarialstandardsboard.org/glossary/unpaid-claims-liability/",Prior V8.3/V8.4 documented review retained
+50,"HFMA, MAP Keys (revenue cycle benchmarking). https://www.hfma.org/data-and-insights/map-initiative/map-keys/",Prior V8.3/V8.4 documented review retained
+51,"CMS, Medicaid managed care Medical Loss Ratio. https://www.medicaid.gov/medicaid/managed-care/guidance/medical-loss-ratio",Prior V8.3/V8.4 documented review retained
+52,"CMS, HHS Notice of Benefit and Payment Parameters for 2027 Final Rule. https://www.cms.gov/newsroom/fact-sheets/hhs-notice-benefit-and-payment-parameters-2027-final-rule",Prior V8.3/V8.4 documented review retained
+53,"AHRQ, HCUP SID Notes: Length of Stay. https://hcup-us.ahrq.gov/db/vars/siddistnote.jsp?var=los",Prior V8.3/V8.4 documented review retained
+54,"CDC, Health, United States: Bed, health facility. https://www.cdc.gov/nchs/hus/sources-definitions/bed-health-facility.htm",Prior V8.3/V8.4 documented review retained
+55,"CDC, Health, United States: Prevalence. https://www.cdc.gov/nchs/hus/sources-definitions/prevalence.htm",Prior V8.3/V8.4 documented review retained
+56,"NIST/SEMATECH e-Handbook of Statistical Methods, What are Control Charts?. https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm",Prior V8.3/V8.4 documented review retained
+57,"CMS, Risk Adjustment model software and diagnosis mappings. https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics/risk-adjustment",Prior V8.3/V8.4 documented review retained
+58,"NCQA, Measure Certification. https://www.ncqa.org/programs/data-and-information-technology/hit-and-data-certification/measure-certification/",Prior V8.3/V8.4 documented review retained
+59,"HHS OCR, Minimum Necessary Requirement. https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/minimum-necessary-requirement/index.html",Prior V8.3/V8.4 documented review retained
+60,"HHS OCR, Business Associate Contracts. https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html",Prior V8.3/V8.4 documented review retained
+61,"HHS OCR, HIPAA and Research. https://www.hhs.gov/hipaa/for-professionals/special-topics/research/index.html",Prior V8.3/V8.4 documented review retained
+62,"HHS OCR, Breach Notification Rule. https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",Prior V8.3/V8.4 documented review retained
+63,"Microsoft Support, Items that may have cached data found. https://support.microsoft.com/en-us/excel/items-that-may-have-cached-data-found",Prior V8.3/V8.4 documented review retained
+64,"Anthropic Help Center, HIPAA-ready Enterprise plans. https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",Prior V8.3/V8.4 documented review retained
+65,"Google Workspace Help, Generative AI in Google Workspace Privacy Hub. https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",Prior V8.3/V8.4 documented review retained
+66,"Anthropic Help Center, Unified Claude Coverage for HIPAA customers. https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers",Prior V8.3/V8.4 documented review retained
+67,"Anthropic Help Center, Get started with Claude Sheets. https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets",Prior V8.3/V8.4 documented review retained
+68,"Anthropic Help Center, Use your Claude Platform account in a third-party app. https://support.claude.com/en/articles/18467148-use-your-claude-platform-account-in-a-third-party-app",Prior V8.3/V8.4 documented review retained
+69,"Microsoft Support, Frequently asked questions about Copilot in Excel. https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel",Prior V8.3/V8.4 documented review retained
+70,"Amazon KDP, Set Trim Size, Bleed, and Margins. https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6",Source located in V9.2 public research

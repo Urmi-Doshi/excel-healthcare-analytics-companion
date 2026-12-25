@@ -1,0 +1,12 @@
+﻿practice_id,check,actual,expected,status
+18,flags,"[1, 0, 0, 0, 1]","[1, 0, 0, 0, 1]",PASS
+18,rate,0.4,0.4,PASS
+19,rate,0.5,0.5,PASS
+19,wait,12,12,PASS
+19,changed status mean,9.666666666666666,9.666666666666666,PASS
+20,scores,"[0.75, 0.5, 1.0, 0.25]","[0.75, 0.5, 1, 0.25]",PASS
+20,mean,0.625,0.625,PASS
+20,counts at thresholds,"[2, 1]","[2, 1]",PASS
+F8,unique covered days,22,22,PASS
+F8,simplified PDC,0.7333333333333333,0.7333333333333333,PASS
+F8,naive supply,0.8333333333333334,0.8333333333333334,PASS

@@ -1,0 +1,101 @@
+Member_ID,Age_2025,Plan,Region,PCP_ID,Diabetes_Flag,CHF_Flag
+M00001,39,Medicare Advantage,South,P222,0,0
+M00002,71,Medicaid,East,P206,1,0
+M00003,72,Medicaid,South,P118,0,0
+M00004,44,Medicaid,South,P005,0,0
+M00005,62,Medicaid,West,P031,0,0
+M00006,26,Medicaid,East,P206,0,0
+M00007,75,Commercial,South,P135,0,0
+M00008,80,Medicaid,East,P135,0,0
+M00009,54,Commercial,South,P162,0,1
+M00010,77,Commercial,West,P164,1,0
+M00011,39,Commercial,North,P173,0,0
+M00012,76,Commercial,West,P069,1,0
+M00013,85,Medicare Advantage,West,P049,1,0
+M00014,63,Commercial,North,P049,1,0
+M00015,28,Medicare Advantage,North,P176,0,0
+M00016,61,Medicare Advantage,South,P031,1,0
+M00017,36,Medicare Advantage,North,P181,0,0
+M00018,30,Medicare Advantage,South,P162,0,0
+M00019,59,Commercial,North,P226,1,0
+M00020,30,Commercial,East,P045,0,0
+M00021,72,Medicaid,West,P002,1,0
+M00022,29,Medicare Advantage,West,P029,0,0
+M00023,67,Medicare Advantage,West,P121,0,0
+M00024,40,Medicaid,West,P233,0,0
+M00025,41,Medicare Advantage,West,P203,0,0
+M00026,89,Medicaid,West,P202,0,0
+M00027,63,Medicare Advantage,North,P154,1,0
+M00028,77,Medicaid,North,P041,1,1
+M00029,39,Commercial,North,P091,1,0
+M00030,42,Commercial,West,P225,0,0
+M00031,70,Medicare Advantage,North,P011,1,0
+M00032,67,Medicare Advantage,East,P017,0,0
+M00033,53,Medicaid,North,P118,0,0
+M00034,44,Medicaid,North,P066,0,0
+M00035,41,Medicare Advantage,North,P035,0,0
+M00036,62,Medicare Advantage,East,P187,0,0
+M00037,52,Commercial,West,P240,0,0
+M00038,82,Medicaid,West,P244,0,0
+M00039,63,Commercial,East,P140,0,0
+M00040,75,Medicaid,South,P064,0,0
+M00041,20,Commercial,North,P158,0,0
+M00042,30,Medicaid,East,P118,1,0
+M00043,62,Medicaid,West,P171,0,0
+M00044,69,Medicaid,South,P224,0,1
+M00045,34,Commercial,North,P036,0,0
+M00046,78,Commercial,East,P037,0,0
+M00047,90,Commercial,East,P110,0,0
+M00048,29,Medicaid,West,P108,0,0
+M00049,45,Commercial,North,P248,0,0
+M00050,28,Commercial,South,P047,0,0
+M00051,43,Commercial,East,P068,0,0
+M00052,84,Commercial,South,P135,0,0
+M00053,51,Commercial,South,P237,0,0
+M00054,49,Medicare Advantage,West,P085,0,0
+M00055,74,Medicare Advantage,South,P228,0,0
+M00056,36,Medicaid,East,P066,1,0
+M00057,55,Medicare Advantage,West,P148,1,0
+M00058,86,Medicare Advantage,East,P166,0,1
+M00059,74,Commercial,East,P008,0,0
+M00060,38,Medicaid,West,P060,0,0
+M00061,80,Medicare Advantage,South,P052,0,0
+M00062,29,Commercial,West,P143,0,0
+M00063,41,Commercial,West,P238,0,0
+M00064,30,Commercial,East,P128,0,0
+M00065,29,Commercial,West,P045,0,1
+M00066,61,Medicaid,North,P203,0,0
+M00067,20,Commercial,West,P010,0,0
+M00068,64,Medicare Advantage,East,P197,1,0
+M00069,71,Medicaid,South,P108,1,0
+M00070,87,Medicaid,East,P015,0,0
+M00071,72,Commercial,North,P179,0,0
+M00072,21,Medicaid,North,P065,0,0
+M00073,43,Commercial,West,P139,0,0
+M00074,49,Commercial,North,P220,0,1
+M00075,27,Commercial,North,P028,0,0
+M00076,74,Commercial,South,P044,0,0
+M00077,60,Medicare Advantage,West,P187,0,0
+M00078,87,Medicaid,South,P084,0,0
+M00079,26,Medicaid,East,P248,0,1
+M00080,55,Medicare Advantage,South,P043,0,0
+M00081,42,Medicaid,South,P197,1,0
+M00082,39,Medicare Advantage,South,P241,0,1
+M00083,27,Medicare Advantage,North,P199,1,1
+M00084,47,Medicare Advantage,East,P086,0,0
+M00085,32,Medicare Advantage,East,P078,0,0
+M00086,29,Commercial,South,P237,0,0
+M00087,52,Medicaid,West,P218,1,0
+M00088,60,Medicare Advantage,South,P114,0,0
+M00089,35,Medicaid,East,P161,0,0
+M00090,48,Medicaid,West,P032,0,0
+M00091,30,Medicare Advantage,West,P153,0,0
+M00092,63,Medicare Advantage,East,P175,0,0
+M00093,86,Medicaid,East,P193,0,0
+M00094,69,Commercial,West,P076,0,0
+M00095,68,Medicaid,West,P005,0,0
+M00096,56,Commercial,North,P110,1,0
+M00097,80,Medicare Advantage,North,P032,1,1
+M00098,87,Commercial,East,P169,0,0
+M00099,56,Commercial,West,P097,0,0
+M00100,89,Medicaid,West,P038,1,0

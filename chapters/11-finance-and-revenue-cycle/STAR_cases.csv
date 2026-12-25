@@ -1,0 +1,4 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+24,11,Rising medical expenditures,Finance; Medical_Claims; Eligibility,PMPM and budget variance; reconcile scope
+25,11,Denials and revenue cycle,Denials; Medical_Claims,Denial rate and expected payment shortfall; open denial age proxy
+26,11,Financial performance,Finance,Demo cost/premium ratio; IBNR assumption

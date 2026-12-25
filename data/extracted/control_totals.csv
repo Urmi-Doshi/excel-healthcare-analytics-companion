@@ -1,0 +1,22 @@
+Metric,Full,Practice
+Members,5000,100
+Member months,60000,1200
+Medical claim rows,50000,1040
+Billed amount,180337928.99,3711860.79
+Allowed amount,118214026.39,2429527.71
+Paid amount,94032118.96,1988218.33
+Medical paid PMPM,1567.201983,1656.848608
+Denied claims,3000,51
+Denial rate,0.06,0.04903846
+Encounters,5000,101
+Mean LOS days,6.41,6.633663
+Readmission index discharges,4700,95
+Index discharges with unplanned return,513,11
+Educational readmission rate,0.10914894,0.11578947
+Scheduled noncancelled appointments,9183,197
+No-shows,1609,35
+Quality denominator,5896,118
+Quality numerator,4196,91
+Educational quality rate,0.71166893,0.77118644
+Pharmacy paid,2654446.88,52965.39
+Mean demo risk,0.59998,0.6025

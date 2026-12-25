@@ -1,0 +1,10 @@
+﻿practice_id,check,actual,expected,status
+16,mean,5,5,PASS
+16,median,3,3,PASS
+16,SD rounded,4.53,4.53,PASS
+16,range,11,11,PASS
+16,inclusive P75,4,4,PASS
+16,replacement mean,3.4,3.4,PASS
+17,predictions,"[140.0, 150.0, 160.0]","[140, 150, 160]",PASS
+17,linear MAE,4.0,4,PASS
+17,naive MAE,16,16,PASS

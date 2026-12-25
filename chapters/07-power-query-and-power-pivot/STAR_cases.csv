@@ -1,0 +1,3 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+14,7,Monthly claims consolidation,monthly_claims/,"Append 12 files, compare to clean 50,000 rows"
+15,7,"Integrated claims, members, providers",Medical_Claims; Members; Providers,Many-to-one joins; preserve counts

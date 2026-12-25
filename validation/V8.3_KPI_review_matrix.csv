@@ -1,0 +1,29 @@
+KPI,Location,Evidence scope,Review finding / limit,Reference numbers
+PMPM,"Case 24, 29",Source recomputation,Full-month exposure; service vs paid basis defined,Internal definition
+"Admissions per 1,000 member months",Case 07,Source recomputation,Admission grain; not annualized,Internal definition
+Average LOS,"Cases 06, 16",Source recomputation,Date difference; zero-day possible,53
+Census at date,Case 02,Source recomputation,Half-open date interval; not facility-wide,Internal definition
+Bed occupancy,Appendix B,Definition only,Staffed bed-days missing,54
+30-day readmission proxy,Case 18,Source recomputation,Complete year-end observation; planned flag applies to returns; no CMS risk adjustment,32
+"ED visits per 1,000 member months",Appendix B,Definition only,No distinct ED visit key,Internal definition
+Appointment no-show rate,Case 19,Source recomputation,Cancelled excluded; unknown statuses reviewed,Internal definition
+Average appointment wait,Case 19,Source recomputation,Supplied days; cannot independently reconstruct from booking timestamp,Internal definition
+SLA compliance,Workshop 4.11,Toy boundary test,Calendar/working days and inclusive endpoints,Internal definition
+Chronic condition prevalence,Case 20,Source observation (no prior expected value),"Supplied condition flags, no validated diagnosis algorithm",55
+High-cost member rate,Case 08,Source recomputation,Threshold applied after member aggregation,Internal definition
+High-risk review rate,Case 20,Source recomputation,Fictional risk threshold; not clinical triage,Internal definition
+PDC teaching proxy,Appendix B,Toy boundary test,"Union of days, not official PQA measure",47
+Preventive care performance,Case 21,Source recomputation,Eligible nonexcluded flags; not HEDIS,33;46
+Care gaps,Case 21,Source recomputation,Unknown documentation distinct from actual unmet service,33;46
+Provider scorecard rate,Case 22,Source recomputation,One measure at a time; counts retained,33;46
+Denial rate,Case 25,Source recomputation,Paid/Denied adjudicated payer extract; no remittance benchmark,50
+Expected-less-paid variance,Case 25,Source recomputation,Denial-specific amount not recoverable dollars,50
+AR aging,Appendix B,Definition only,"No receivable ledger, only denial dates",50
+Budget variance,Case 24,Source recomputation,Positive is unfavorable cost variance,Internal definition
+Budget variance %,Appendix B,Source observation (no prior expected value),Zero budget not calculable,Internal definition
+Paid cost ratio proxy,Case 26,Source recomputation,Medical AND pharmacy; not regulatory MLR,36;37;51
+Illustrative IBNR,Case 26,Source recomputation,Supplied additive scenario only; not reserves,48;49
+Educational risk weight,"Case 20, 23",Source recomputation,Invented weights; not CMS or HHS model,35;45;52;57
+Forecast MAE,Case 17 / workshop,Source recomputation + toy boundary test,Time-ordered holdout; absolute error,Internal definition
+Data completeness,Appendix B,Toy boundary test,Required fields only; blank text policy,Internal definition
+Reconciliation difference,Appendix B,Source recomputation,Target minus source; compare detail as well,Internal definition

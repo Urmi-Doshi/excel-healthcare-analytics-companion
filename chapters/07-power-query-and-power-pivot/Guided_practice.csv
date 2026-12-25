@@ -1,0 +1,4 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+7,14,Append two monthly files without duplicating a month,14,"Jan $300; Feb $200; full output 4 rows, $500. Second refresh should replace the query output, not append another copy.",Reference results checked separately; native Excel and AI execution pending
+7,15,Detect a multiplying join before reporting,15,"Match counts 1, 2, 0. Original 3 rows/$350. Expanded join 4 rows/$550; unmatched P3 is retained. After an authorized unique-key correction: 3 rows/$350, with P3 still unmatched.",Reference results checked separately; native Excel and AI execution pending
+7,F7,Use a data model measure instead of averaging ratios,Foundational drill,"M1 paid $300/exposure 3 = $100; M2 $600/6 = $100; total $900/9 = $100. If M2 paid changes to $900, total $1,200/9 = $133.33, not $125.",Reference results checked separately; native Excel and AI execution pending

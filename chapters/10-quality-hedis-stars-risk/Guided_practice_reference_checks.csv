@@ -1,0 +1,6 @@
+﻿practice_id,check,actual,expected,status
+21,counts and gaps,"(3, 1, ['M2', 'M5'])","(3, 1, ['M2', 'M5'])",PASS
+22,weighted,0.7419354838709677,0.7419354838709677,PASS
+22,unweighted,0.8333333333333334,0.8333333333333334,PASS
+22,gaps,"[2, 0, 0, 6]","[2, 0, 0, 6]",PASS
+23,target scenarios,"[[2, 2, 0, None], [12, 4, 0, None]]","[[2, 2, 0, None], [12, 4, 0, None]]",PASS

@@ -1,0 +1,30 @@
+Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+1,1,Weighted medical PMPM,Chapter 1 mini-example; Eligibility; Medical_Claims,Weighted PMPM; verify denominator
+2,2,Hospital census,Encounters; Facilities,Count active stays on a specified date
+3,2,Enrollment,Members; Eligibility,Member months by plan
+4,3,Provider directory cleaning,Providers_Raw; Providers,"Flag duplicate, blank specialty, padded name"
+5,3,Potential duplicate claims,Claims_Raw; Medical_Claims,Flag one duplicate; quarantine missing date/unmatched provider
+6,4,Hospital length of stay,Encounters,Date subtraction; mean LOS
+7,4,Utilization rates,Encounters; Eligibility,"Admissions per 1,000 member months, clearly labeled"
+8,4,High-cost members,Medical_Claims; Members,"Aggregate paid by member, sort, threshold"
+9,5,Claims and eligibility,Medical_Claims; Eligibility,Member + service month match
+10,5,Provider identifiers,Claims_Raw; Providers,Exact match and exception flag
+11,5,Expected vs actual payment,Medical_Claims,Expected minus paid; separate denials
+12,6,Hospital admissions,Encounters; Facilities,Pivot count by facility/month
+13,6,Denial patterns,Denials; Medical_Claims,Join and summarize reason; denominator from all claims
+14,7,Monthly claims consolidation,monthly_claims/,"Append 12 files, compare to clean 50,000 rows"
+15,7,"Integrated claims, members, providers",Medical_Claims; Members; Providers,Many-to-one joins; preserve counts
+16,8,LOS variation,Encounters,Descriptive statistics and interpretation
+17,8,Medical cost forecast,Finance,"Time-ordered training and holdout, no forecast leakage"
+18,9,30-day readmissions,Encounters,Same-member unplanned return; full 30-day follow-up
+19,9,Ambulatory access,Appointments,No-shows / noncancelled; wait time
+20,9,High-risk population,Members; Risk; Pharmacy_Claims,Segment by flags and demo weights; PDC optional
+21,10,Preventive care gaps,Quality,Eligible nonexcluded minus numerator
+22,10,Provider scorecard,Quality; Providers,Group by measure; denominator-weighted rates
+23,10,Educational Stars and risk,Quality; Risk,Illustrative only; no official cut points or coefficients
+24,11,Rising medical expenditures,Finance; Medical_Claims; Eligibility,PMPM and budget variance; reconcile scope
+25,11,Denials and revenue cycle,Denials; Medical_Claims,Denial rate and expected payment shortfall; open denial age proxy
+26,11,Financial performance,Finance,Demo cost/premium ratio; IBNR assumption
+27,12,AI-assisted dashboard,Finance; Quality; Encounters,Compare with manual verified calculations
+28,12,Validate AI outputs,Claims_Raw; Eligibility; Medical_Claims,Test weighted PMPM and exception detection
+29,13,Integrated capstone,All clean tables,Reconcile domain KPIs and communicate actions

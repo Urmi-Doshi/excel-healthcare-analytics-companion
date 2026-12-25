@@ -1,0 +1,4 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+21,10,Preventive care gaps,Quality,Eligible nonexcluded minus numerator
+22,10,Provider scorecard,Quality; Providers,Group by measure; denominator-weighted rates
+23,10,Educational Stars and risk,Quality; Risk,Illustrative only; no official cut points or coefficients

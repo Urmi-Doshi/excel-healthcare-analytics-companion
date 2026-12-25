@@ -1,0 +1,4 @@
+﻿figure,caption,asset,source,pixels_w,pixels_h,width_in,height_in,effective_ppi,print_target
+Figure 5.1,Figure 5.1. Exact VLOOKUP anatomy.,N06,Conceptual workflow; not an Excel or AI interface screenshot.,2400,765,5.3,1.69,453,PASS
+Figure 5.2,Figure 5.2. XLOOKUP separates ranges.,N07,Conceptual workflow; not an Excel or AI interface screenshot.,2400,765,5.3,1.69,453,PASS
+Figure 5.3,Figure 5.3. Lookup acceptance test.,N08,Conceptual teaching example; synthetic values.,2400,824,5.3,1.82,453,PASS

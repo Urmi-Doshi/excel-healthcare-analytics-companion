@@ -1,0 +1,3 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+12,6,Hospital admissions,Encounters; Facilities,Pivot count by facility/month
+13,6,Denial patterns,Denials; Medical_Claims,Join and summarize reason; denominator from all claims

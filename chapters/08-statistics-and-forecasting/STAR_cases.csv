@@ -1,0 +1,3 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+16,8,LOS variation,Encounters,Descriptive statistics and interpretation
+17,8,Medical cost forecast,Finance,"Time-ordered training and holdout, no forecast leakage"

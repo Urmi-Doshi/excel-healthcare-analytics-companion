@@ -1,0 +1,4 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+9,5,Claims and eligibility,Medical_Claims; Eligibility,Member + service month match
+10,5,Provider identifiers,Claims_Raw; Providers,Exact match and exception flag
+11,5,Expected vs actual payment,Medical_Claims,Expected minus paid; separate denials

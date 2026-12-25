@@ -1,0 +1,4 @@
+﻿practice_id,check,actual,expected,status
+29,member aggregation,"[(300, 2, 1), (50, 1, 0)]","[(300, 2, 1), (50, 1, 0)]",PASS
+29,quality rate,0.3333333333333333,0.3333333333333333,PASS
+29,inflated paid,600,600,PASS

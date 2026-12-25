@@ -1,0 +1,8 @@
+﻿practice_id,check,actual,expected,status
+14,append sums,"[300, 200]","[300, 200]",PASS
+14,duplicate Jan effect,"(6, 800)","(6, 800)",PASS
+15,key matches,"[1, 2, 0]","[1, 2, 0]",PASS
+15,join expansion,"(4, 550)","(4, 550)",PASS
+F7,member paid,"[300, 600]","[300, 600]",PASS
+F7,total ratio,100.0,100,PASS
+F7,changed total,133.33333333333334,133.33333333333334,PASS

@@ -1,0 +1,251 @@
+Provider_ID,Provider_Name,Specialty,Facility_ID,Active_Flag
+P001,MegaStar Provider 001,Internal Medicine,F041,1
+P002,MegaStar Provider 002,Internal Medicine,F029,1
+P003,MegaStar Provider 003,Other,F050,1
+P004,MegaStar Provider 004,Other,F004,1
+P005,MegaStar Provider 005,Other,F036,1
+P006,MegaStar Provider 006,Primary Care,F016,1
+P007,MegaStar Provider 007,Endocrinology,F007,1
+P008,MegaStar Provider 008,Cardiology,F025,1
+P009,MegaStar Provider 009,Endocrinology,F001,1
+P010,MegaStar Provider 010,Endocrinology,F037,1
+P011,MegaStar Provider 011,Endocrinology,F021,1
+P012,MegaStar Provider 012,Endocrinology,F018,1
+P013,MegaStar Provider 013,Endocrinology,F021,1
+P014,MegaStar Provider 014,Other,F026,1
+P015,MegaStar Provider 015,Primary Care,F023,1
+P016,MegaStar Provider 016,Endocrinology,F039,1
+P017,MegaStar Provider 017,Internal Medicine,F013,1
+P018,MegaStar Provider 018,Primary Care,F031,1
+P019,MegaStar Provider 019,Cardiology,F023,1
+P020,MegaStar Provider 020,Primary Care,F017,1
+P021,MegaStar Provider 021,Internal Medicine,F029,1
+P022,MegaStar Provider 022,Primary Care,F026,1
+P023,MegaStar Provider 023,Endocrinology,F028,1
+P024,MegaStar Provider 024,Endocrinology,F030,1
+P025,MegaStar Provider 025,Internal Medicine,F012,1
+P026,MegaStar Provider 026,Primary Care,F009,1
+P027,MegaStar Provider 027,Internal Medicine,F032,1
+P028,MegaStar Provider 028,Cardiology,F007,1
+P029,MegaStar Provider 029,Endocrinology,F008,1
+P030,MegaStar Provider 030,Cardiology,F004,1
+P031,MegaStar Provider 031,Endocrinology,F004,1
+P032,MegaStar Provider 032,Other,F006,1
+P033,MegaStar Provider 033,Internal Medicine,F022,1
+P034,MegaStar Provider 034,Other,F009,1
+P035,MegaStar Provider 035,Endocrinology,F002,1
+P036,MegaStar Provider 036,Internal Medicine,F010,1
+P037,MegaStar Provider 037,Internal Medicine,F045,1
+P038,MegaStar Provider 038,Internal Medicine,F032,1
+P039,MegaStar Provider 039,Primary Care,F010,1
+P040,MegaStar Provider 040,Other,F040,1
+P041,MegaStar Provider 041,Endocrinology,F044,1
+P042,MegaStar Provider 042,Internal Medicine,F001,1
+P043,MegaStar Provider 043,Internal Medicine,F043,1
+P044,MegaStar Provider 044,Cardiology,F032,1
+P045,MegaStar Provider 045,Internal Medicine,F050,1
+P046,MegaStar Provider 046,Cardiology,F002,1
+P047,MegaStar Provider 047,Endocrinology,F019,1
+P048,MegaStar Provider 048,Endocrinology,F036,1
+P049,MegaStar Provider 049,Cardiology,F020,1
+P050,MegaStar Provider 050,Primary Care,F023,1
+P051,MegaStar Provider 051,Other,F019,1
+P052,MegaStar Provider 052,Internal Medicine,F007,1
+P053,MegaStar Provider 053,Internal Medicine,F032,1
+P054,MegaStar Provider 054,Primary Care,F007,1
+P055,MegaStar Provider 055,Primary Care,F041,1
+P056,MegaStar Provider 056,Endocrinology,F025,1
+P057,MegaStar Provider 057,Primary Care,F023,1
+P058,MegaStar Provider 058,Endocrinology,F039,1
+P059,MegaStar Provider 059,Other,F019,1
+P060,MegaStar Provider 060,Endocrinology,F020,1
+P061,MegaStar Provider 061,Cardiology,F017,1
+P062,MegaStar Provider 062,Primary Care,F049,1
+P063,MegaStar Provider 063,Internal Medicine,F008,1
+P064,MegaStar Provider 064,Primary Care,F035,1
+P065,MegaStar Provider 065,Cardiology,F041,1
+P066,MegaStar Provider 066,Endocrinology,F005,1
+P067,MegaStar Provider 067,Cardiology,F029,1
+P068,MegaStar Provider 068,Primary Care,F045,1
+P069,MegaStar Provider 069,Endocrinology,F037,1
+P070,MegaStar Provider 070,Endocrinology,F037,1
+P071,MegaStar Provider 071,Other,F028,1
+P072,MegaStar Provider 072,Primary Care,F031,1
+P073,MegaStar Provider 073,Internal Medicine,F037,1
+P074,MegaStar Provider 074,Other,F020,1
+P075,MegaStar Provider 075,Primary Care,F008,1
+P076,MegaStar Provider 076,Other,F010,1
+P077,MegaStar Provider 077,Internal Medicine,F018,1
+P078,MegaStar Provider 078,Endocrinology,F037,1
+P079,MegaStar Provider 079,Endocrinology,F005,1
+P080,MegaStar Provider 080,Primary Care,F002,1
+P081,MegaStar Provider 081,Cardiology,F046,1
+P082,MegaStar Provider 082,Other,F032,1
+P083,MegaStar Provider 083,Endocrinology,F007,1
+P084,MegaStar Provider 084,Primary Care,F005,1
+P085,MegaStar Provider 085,Other,F009,1
+P086,MegaStar Provider 086,Primary Care,F040,1
+P087,MegaStar Provider 087,Primary Care,F003,1
+P088,MegaStar Provider 088,Other,F049,1
+P089,MegaStar Provider 089,Internal Medicine,F018,1
+P090,MegaStar Provider 090,Primary Care,F021,1
+P091,MegaStar Provider 091,Other,F024,1
+P092,MegaStar Provider 092,Cardiology,F032,1
+P093,MegaStar Provider 093,Cardiology,F018,1
+P094,MegaStar Provider 094,Cardiology,F029,1
+P095,MegaStar Provider 095,Endocrinology,F043,1
+P096,MegaStar Provider 096,Other,F043,1
+P097,MegaStar Provider 097,Internal Medicine,F017,1
+P098,MegaStar Provider 098,Endocrinology,F043,1
+P099,MegaStar Provider 099,Primary Care,F022,1
+P100,MegaStar Provider 100,Primary Care,F010,1
+P101,MegaStar Provider 101,Cardiology,F008,1
+P102,MegaStar Provider 102,Cardiology,F016,1
+P103,MegaStar Provider 103,Other,F029,1
+P104,MegaStar Provider 104,Cardiology,F012,1
+P105,MegaStar Provider 105,Endocrinology,F001,1
+P106,MegaStar Provider 106,Cardiology,F001,1
+P107,MegaStar Provider 107,Internal Medicine,F023,1
+P108,MegaStar Provider 108,Primary Care,F048,1
+P109,MegaStar Provider 109,Primary Care,F007,1
+P110,MegaStar Provider 110,Primary Care,F042,1
+P111,MegaStar Provider 111,Cardiology,F017,1
+P112,MegaStar Provider 112,Other,F007,1
+P113,MegaStar Provider 113,Endocrinology,F036,1
+P114,MegaStar Provider 114,Cardiology,F038,1
+P115,MegaStar Provider 115,Other,F025,1
+P116,MegaStar Provider 116,Endocrinology,F006,1
+P117,MegaStar Provider 117,Other,F028,1
+P118,MegaStar Provider 118,Primary Care,F025,1
+P119,MegaStar Provider 119,Primary Care,F042,1
+P120,MegaStar Provider 120,Other,F036,1
+P121,MegaStar Provider 121,Primary Care,F045,1
+P122,MegaStar Provider 122,Internal Medicine,F003,1
+P123,MegaStar Provider 123,Cardiology,F014,1
+P124,MegaStar Provider 124,Internal Medicine,F046,1
+P125,MegaStar Provider 125,Endocrinology,F029,1
+P126,MegaStar Provider 126,Primary Care,F005,1
+P127,MegaStar Provider 127,Internal Medicine,F041,1
+P128,MegaStar Provider 128,Primary Care,F041,1
+P129,MegaStar Provider 129,Endocrinology,F012,1
+P130,MegaStar Provider 130,Other,F019,1
+P131,MegaStar Provider 131,Cardiology,F018,1
+P132,MegaStar Provider 132,Other,F046,1
+P133,MegaStar Provider 133,Other,F039,1
+P134,MegaStar Provider 134,Internal Medicine,F007,1
+P135,MegaStar Provider 135,Other,F013,1
+P136,MegaStar Provider 136,Endocrinology,F019,1
+P137,MegaStar Provider 137,Primary Care,F028,1
+P138,MegaStar Provider 138,Internal Medicine,F020,1
+P139,MegaStar Provider 139,Cardiology,F001,1
+P140,MegaStar Provider 140,Primary Care,F049,1
+P141,MegaStar Provider 141,Internal Medicine,F030,1
+P142,MegaStar Provider 142,Internal Medicine,F003,1
+P143,MegaStar Provider 143,Cardiology,F008,1
+P144,MegaStar Provider 144,Cardiology,F032,1
+P145,MegaStar Provider 145,Endocrinology,F017,1
+P146,MegaStar Provider 146,Cardiology,F010,1
+P147,MegaStar Provider 147,Endocrinology,F013,1
+P148,MegaStar Provider 148,Endocrinology,F042,1
+P149,MegaStar Provider 149,Internal Medicine,F049,1
+P150,MegaStar Provider 150,Other,F010,1
+P151,MegaStar Provider 151,Other,F006,1
+P152,MegaStar Provider 152,Primary Care,F047,1
+P153,MegaStar Provider 153,Internal Medicine,F012,1
+P154,MegaStar Provider 154,Internal Medicine,F005,1
+P155,MegaStar Provider 155,Primary Care,F003,1
+P156,MegaStar Provider 156,Endocrinology,F040,1
+P157,MegaStar Provider 157,Internal Medicine,F033,1
+P158,MegaStar Provider 158,Primary Care,F014,1
+P159,MegaStar Provider 159,Cardiology,F036,1
+P160,MegaStar Provider 160,Endocrinology,F021,1
+P161,MegaStar Provider 161,Internal Medicine,F017,1
+P162,MegaStar Provider 162,Endocrinology,F036,1
+P163,MegaStar Provider 163,Internal Medicine,F048,1
+P164,MegaStar Provider 164,Endocrinology,F015,1
+P165,MegaStar Provider 165,Primary Care,F024,1
+P166,MegaStar Provider 166,Primary Care,F043,1
+P167,MegaStar Provider 167,Primary Care,F011,1
+P168,MegaStar Provider 168,Internal Medicine,F001,1
+P169,MegaStar Provider 169,Primary Care,F028,1
+P170,MegaStar Provider 170,Endocrinology,F019,1
+P171,MegaStar Provider 171,Endocrinology,F002,1
+P172,MegaStar Provider 172,Internal Medicine,F004,1
+P173,MegaStar Provider 173,Other,F033,1
+P174,MegaStar Provider 174,Primary Care,F037,1
+P175,MegaStar Provider 175,Cardiology,F024,1
+P176,MegaStar Provider 176,Internal Medicine,F024,1
+P177,MegaStar Provider 177,Primary Care,F045,1
+P178,MegaStar Provider 178,Other,F023,1
+P179,MegaStar Provider 179,Internal Medicine,F016,1
+P180,MegaStar Provider 180,Cardiology,F047,1
+P181,MegaStar Provider 181,Other,F028,1
+P182,MegaStar Provider 182,Other,F048,1
+P183,MegaStar Provider 183,Internal Medicine,F049,1
+P184,MegaStar Provider 184,Other,F039,1
+P185,MegaStar Provider 185,Internal Medicine,F017,1
+P186,MegaStar Provider 186,Internal Medicine,F004,1
+P187,MegaStar Provider 187,Other,F039,1
+P188,MegaStar Provider 188,Cardiology,F037,1
+P189,MegaStar Provider 189,Cardiology,F027,1
+P190,MegaStar Provider 190,Endocrinology,F010,1
+P191,MegaStar Provider 191,Cardiology,F008,1
+P192,MegaStar Provider 192,Cardiology,F006,1
+P193,MegaStar Provider 193,Other,F028,1
+P194,MegaStar Provider 194,Other,F010,1
+P195,MegaStar Provider 195,Endocrinology,F024,1
+P196,MegaStar Provider 196,Other,F022,1
+P197,MegaStar Provider 197,Cardiology,F012,1
+P198,MegaStar Provider 198,Primary Care,F050,1
+P199,MegaStar Provider 199,Internal Medicine,F040,1
+P200,MegaStar Provider 200,Endocrinology,F022,1
+P201,MegaStar Provider 201,Other,F022,1
+P202,MegaStar Provider 202,Cardiology,F032,1
+P203,MegaStar Provider 203,Cardiology,F023,1
+P204,MegaStar Provider 204,Other,F029,1
+P205,MegaStar Provider 205,Internal Medicine,F037,1
+P206,MegaStar Provider 206,Internal Medicine,F004,1
+P207,MegaStar Provider 207,Primary Care,F037,1
+P208,MegaStar Provider 208,Primary Care,F021,1
+P209,MegaStar Provider 209,Cardiology,F002,1
+P210,MegaStar Provider 210,Endocrinology,F038,1
+P211,MegaStar Provider 211,Other,F046,1
+P212,MegaStar Provider 212,Endocrinology,F042,1
+P213,MegaStar Provider 213,Other,F014,1
+P214,MegaStar Provider 214,Internal Medicine,F011,1
+P215,MegaStar Provider 215,Cardiology,F039,1
+P216,MegaStar Provider 216,Cardiology,F043,1
+P217,MegaStar Provider 217,Internal Medicine,F016,1
+P218,MegaStar Provider 218,Endocrinology,F001,1
+P219,MegaStar Provider 219,Primary Care,F044,1
+P220,MegaStar Provider 220,Endocrinology,F011,1
+P221,MegaStar Provider 221,Internal Medicine,F033,1
+P222,MegaStar Provider 222,Endocrinology,F004,1
+P223,MegaStar Provider 223,Primary Care,F024,1
+P224,MegaStar Provider 224,Endocrinology,F023,1
+P225,MegaStar Provider 225,Primary Care,F046,1
+P226,MegaStar Provider 226,Primary Care,F017,1
+P227,MegaStar Provider 227,Other,F020,1
+P228,MegaStar Provider 228,Cardiology,F027,1
+P229,MegaStar Provider 229,Cardiology,F046,1
+P230,MegaStar Provider 230,Primary Care,F027,1
+P231,MegaStar Provider 231,Other,F003,1
+P232,MegaStar Provider 232,Cardiology,F009,1
+P233,MegaStar Provider 233,Other,F019,1
+P234,MegaStar Provider 234,Endocrinology,F037,1
+P235,MegaStar Provider 235,Cardiology,F043,1
+P236,MegaStar Provider 236,Cardiology,F046,1
+P237,MegaStar Provider 237,Internal Medicine,F030,1
+P238,MegaStar Provider 238,Internal Medicine,F034,1
+P239,MegaStar Provider 239,Internal Medicine,F005,1
+P240,MegaStar Provider 240,Internal Medicine,F035,1
+P241,MegaStar Provider 241,Primary Care,F010,1
+P242,MegaStar Provider 242,Internal Medicine,F023,1
+P243,MegaStar Provider 243,Cardiology,F050,1
+P244,MegaStar Provider 244,Primary Care,F021,1
+P245,MegaStar Provider 245,Cardiology,F012,1
+P246,MegaStar Provider 246,Cardiology,F018,1
+P247,MegaStar Provider 247,Cardiology,F028,1
+P248,MegaStar Provider 248,Cardiology,F010,1
+P249,MegaStar Provider 249,Cardiology,F001,1
+P250,MegaStar Provider 250,Endocrinology,F045,1

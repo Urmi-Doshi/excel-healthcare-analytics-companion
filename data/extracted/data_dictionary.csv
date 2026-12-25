@@ -1,0 +1,85 @@
+Dataset,Grain,Primary_Key,Field,Type,Definition
+Members,Member,Member_ID,Member_ID,Text,Fictional member key
+Members,Member,Member_ID,Age_2025,Integer,Synthetic age at year end
+Members,Member,Member_ID,Plan,Text,Fictional insurance product category
+Members,Member,Member_ID,Region,Text,"Invented geographic grouping, not actual geography"
+Members,Member,Member_ID,PCP_ID,Text,Assigned primary provider; joins Providers.Provider_ID
+Members,Member,Member_ID,Diabetes_Flag,Integer,Synthetic diabetes indicator
+Members,Member,Member_ID,CHF_Flag,Integer,Synthetic heart failure indicator
+Eligibility,Member/month,Member_ID + Month,Member_ID,Text,Fictional member key
+Eligibility,Member/month,Member_ID + Month,Month,Date,First day of calendar month
+Eligibility,Member/month,Member_ID + Month,Plan,Text,Fictional insurance product category
+Eligibility,Member/month,Member_ID + Month,Member_Month,Integer,One enrolled month per row
+Providers,Provider,Provider_ID,Provider_ID,Text,Fictional provider key
+Providers,Provider,Provider_ID,Provider_Name,Text,Fictional provider display name
+Providers,Provider,Provider_ID,Specialty,Text,Provider specialty grouping
+Providers,Provider,Provider_ID,Facility_ID,Text,Fictional facility key
+Providers,Provider,Provider_ID,Active_Flag,Integer,1 = active in directory
+Facilities,Facility,Facility_ID,Facility_ID,Text,Fictional facility key
+Facilities,Facility,Facility_ID,Facility_Name,Text,Fictional facility display name
+Facilities,Facility,Facility_ID,Facility_Type,Text,Hospital or ambulatory site
+Facilities,Facility,Facility_ID,Region,Text,"Invented geographic grouping, not actual geography"
+Facilities,Facility,Facility_ID,Licensed_Beds,Integer,Illustrative hospital bed capacity; 0 for ambulatory sites
+Medical_Claims,Claim,Claim_ID,Claim_ID,Text,Fictional claim key
+Medical_Claims,Claim,Claim_ID,Member_ID,Text,Fictional member key
+Medical_Claims,Claim,Claim_ID,Provider_ID,Text,Fictional provider key
+Medical_Claims,Claim,Claim_ID,Facility_ID,Text,Fictional facility key
+Medical_Claims,Claim,Claim_ID,Encounter_ID,Text,Optional inpatient stay link; blank for other claim types
+Medical_Claims,Claim,Claim_ID,Service_Date,Date,Date of medical service; admission date for inpatient claim
+Medical_Claims,Claim,Claim_ID,Service_Type,Text,Illustrative care category
+Medical_Claims,Claim,Claim_ID,Billed_Amount,Decimal (USD),Provider billed dollars
+Medical_Claims,Claim,Claim_ID,Allowed_Amount,Decimal (USD),Illustrative contracted allowed dollars
+Medical_Claims,Claim,Claim_ID,Expected_Payment,Decimal (USD),Expected plan payment before denial/short payment
+Medical_Claims,Claim,Claim_ID,Paid_Amount,Decimal (USD),"Actual synthetic paid dollars, zero for denied medical claims"
+Medical_Claims,Claim,Claim_ID,Claim_Status,Text,Paid or Denied
+Pharmacy_Claims,Prescription fill,Rx_ID,Rx_ID,Text,Fictional rx key
+Pharmacy_Claims,Prescription fill,Rx_ID,Member_ID,Text,Fictional member key
+Pharmacy_Claims,Prescription fill,Rx_ID,Drug_Class,Text,Fictional medication category
+Pharmacy_Claims,Prescription fill,Rx_ID,Fill_Date,Date,Prescription dispensing date
+Pharmacy_Claims,Prescription fill,Rx_ID,Days_Supply,Integer,Days of medication supplied
+Pharmacy_Claims,Prescription fill,Rx_ID,Paid_Amount,Decimal (USD),"Actual synthetic paid dollars, zero for denied medical claims"
+Encounters,Inpatient stay,Encounter_ID,Encounter_ID,Text,Fictional encounter key
+Encounters,Inpatient stay,Encounter_ID,Member_ID,Text,Fictional member key
+Encounters,Inpatient stay,Encounter_ID,Facility_ID,Text,Fictional facility key
+Encounters,Inpatient stay,Encounter_ID,Admission_Date,Date,Inpatient admission date
+Encounters,Inpatient stay,Encounter_ID,Discharge_Date,Date,Inpatient discharge date
+Encounters,Inpatient stay,Encounter_ID,Discharge_Status,Text,Home or post-acute disposition
+Encounters,Inpatient stay,Encounter_ID,Planned_Flag,Integer,1 = planned admission; exclude planned returns from demo readmission
+Appointments,Scheduled appointment,Appointment_ID,Appointment_ID,Text,Fictional appointment key
+Appointments,Scheduled appointment,Appointment_ID,Member_ID,Text,Fictional member key
+Appointments,Scheduled appointment,Appointment_ID,Provider_ID,Text,Fictional provider key
+Appointments,Scheduled appointment,Appointment_ID,Appointment_Date,Date,Scheduled appointment date
+Appointments,Scheduled appointment,Appointment_ID,Status,Text,"Completed, No-show, or Cancelled"
+Appointments,Scheduled appointment,Appointment_ID,Wait_Days,Integer,Synthetic days from scheduling to appointment
+Quality,Member/measure/year,Member_ID + Measure_ID + Measure_Year,Member_ID,Text,Fictional member key
+Quality,Member/measure/year,Member_ID + Measure_ID + Measure_Year,Provider_ID,Text,Fictional provider key
+Quality,Member/measure/year,Member_ID + Measure_ID + Measure_Year,Measure_ID,Text,Fictional measure identifier; not official HEDIS
+Quality,Member/measure/year,Member_ID + Measure_ID + Measure_Year,Measure_Year,Integer,Measurement calendar year
+Quality,Member/measure/year,Member_ID + Measure_ID + Measure_Year,Eligible_Flag,Integer,1 = in initial eligible population
+Quality,Member/measure/year,Member_ID + Measure_ID + Measure_Year,Excluded_Flag,Integer,1 = excluded from eligible population
+Quality,Member/measure/year,Member_ID + Measure_ID + Measure_Year,Numerator_Flag,Integer,1 = completed among eligible nonexcluded population
+Risk,Member/model year,Member_ID + Model_Year,Member_ID,Text,Fictional member key
+Risk,Member/model year,Member_ID + Model_Year,Model_Year,Integer,Illustrative model year
+Risk,Member/model year,Member_ID + Model_Year,Base_Weight,Decimal,Invented baseline risk weight
+Risk,Member/model year,Member_ID + Model_Year,Diabetes_Weight,Decimal,"Invented diabetes weight, zero if absent"
+Risk,Member/model year,Member_ID + Model_Year,CHF_Weight,Decimal,"Invented CHF weight, zero if absent"
+Denials,Denied claim,Denial_ID,Denial_ID,Text,Fictional denial key
+Denials,Denied claim,Denial_ID,Claim_ID,Text,Fictional claim key
+Denials,Denied claim,Denial_ID,Denial_Date,Date,Synthetic denial notice date
+Denials,Denied claim,Denial_ID,Denial_Reason,Text,Illustrative denial category
+Denials,Denied claim,Denial_ID,Open_Flag,Integer,1 = unresolved denial as of review date
+Finance,Enterprise month,Month,Month,Date,First day of calendar month
+Finance,Enterprise month,Month,Member_Months,Integer,Enterprise member-month count
+Finance,Enterprise month,Month,Medical_Paid,Decimal (USD),Enterprise medical paid cost in USD
+Finance,Enterprise month,Month,Pharmacy_Paid,Decimal (USD),Enterprise pharmacy paid cost in USD
+Finance,Enterprise month,Month,Premium,Decimal (USD),Illustrative earned premium in USD
+Finance,Enterprise month,Month,Budget_Medical,Decimal (USD),Synthetic budgeted medical costs in USD
+Finance,Enterprise month,Month,Demo_IBNR,Decimal (USD),Fixed instructional 8% of medical paid; not actuarial reserve
+Experience,Survey response,Survey_ID,Survey_ID,Text,Fictional survey key
+Experience,Survey response,Survey_ID,Member_ID,Text,Fictional member key
+Experience,Survey response,Survey_ID,Provider_ID,Text,Fictional provider key
+Experience,Survey response,Survey_ID,Survey_Date,Date,Synthetic survey response date
+Experience,Survey response,Survey_ID,Rating,Integer,Fictional satisfaction score 1–5
+Reference,Reference code,Code_Type + Code,Code_Type,Text,Reference category
+Reference,Reference code,Code_Type + Code,Code,Text,Reference label
+Reference,Reference code,Code_Type + Code,Description,Text,Reference interpretation and limitation

@@ -1,0 +1,11 @@
+﻿figure,caption,asset,source,pixels_w,pixels_h,width_in,height_in,effective_ppi,print_target
+Figure 4.1,Figure 4.1. Exposure-based utilization.,R04,"Saved solution workbook: MegaStar_V4_Part_II_Solutions.xlsx, C07_Util, columns A, B, rows 2–5. Values reformatted for print; not a native Excel screenshot.",2400,940,5.3,2.08,453,PASS
+Figure 4.2,Figure 4.2. Completed age at year-end.,N14,"Saved solution workbook: MegaStar_V8.1_Everyday_Labs_Solutions.xlsx, Everyday_Lab, columns A, B, G, rows 2–7. Values reformatted for print; not a native Excel screenshot.",2400,1172,5.3,2.59,453,PASS
+Figure 4.3,Figure 4.3. Elapsed calendar days.,N15,"Saved solution workbook: MegaStar_V8.1_Everyday_Labs_Solutions.xlsx, Everyday_Lab, columns A, E, I, rows 2–7. Values reformatted for print; not a native Excel screenshot.",2400,1172,5.3,2.59,453,PASS
+Figure 4.4,Figure 4.4. Age-band rule outcomes.,N09,"Saved solution workbook: MegaStar_V8.1_Everyday_Labs_Solutions.xlsx, Everyday_Lab, columns A, G, J, rows 2–7. Values reformatted for print; not a native Excel screenshot.",2400,1172,5.3,2.59,453,PASS
+Figure 4.5,Figure 4.5. Conditional formatting: text flags.,N12,"Saved MegaStar_V8.1_Everyday_Labs_Solutions.xlsx, Everyday_Lab A2:A7, D2:D7, I2:I7 and K2:K7; print rendering of the proposed rule, not native Excel conditional formatting.",2400,1172,5.3,2.59,453,PASS
+Figure 4.6,Figure 4.6. Nested IF: priority decision.,N10,Conceptual workflow; not an Excel or AI interface screenshot.,2400,852,5.3,1.88,453,PASS
+Figure 4.7,Figure 4.7. COUNTIFS: six-record exercise.,N11,Saved Everyday_Lab A2:D7; independently counted from the six synthetic records.,2400,824,5.3,1.82,453,PASS
+Figure 4.8,Figure 4.8. Completed Everyday_Lab (rendered from the Everyday Labs solution workbook).,Retained,Retained V8.5 workbook illustration,2960,357,5.35,0.65,553,PASS
+Figure 4.9,Figure 4.9. Calendar versus business days.,N16,"Saved solution workbook: MegaStar_V8.1_Everyday_Labs_Solutions.xlsx, SLA_Lab, columns A, D, E, G, rows 2–5. Values reformatted for print; not a native Excel screenshot.",2400,940,5.3,2.08,453,PASS
+Figure 4.10,"Figure 4.10. Calendar days, business days and SLA flags.",Retained,Retained V8.5 workbook illustration,2391,277,5.35,0.62,447,PASS

@@ -1,0 +1,10 @@
+﻿practice_id,check,actual,expected,status
+24,PMPMs,"[500.0, 550.0]","[500, 550]",PASS
+24,bridge,"(160000, 100000.0, 60000.0)","(160000, 100000, 60000)",PASS
+24,budget variance,30000,30000,PASS
+25,valid open ages,"[30, 31, None, None]","[30, 31, None, None]",PASS
+25,classified amount,350,350,PASS
+26,ratios,"[0.8181818181818182, 0.8636363636363636, 0.9090909090909091]","[0.8181818181818182, 0.8636363636363636, 0.9090909090909091]",PASS
+F9,baseline,550.0,550,PASS
+F9,target paid,600000,600000,PASS
+F9,required reduction,60000,60000,PASS

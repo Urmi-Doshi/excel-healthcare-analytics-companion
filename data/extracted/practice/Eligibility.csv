@@ -1,0 +1,1201 @@
+Member_ID,Month,Plan,Member_Month
+M00001,2025-01-01,Medicare Advantage,1
+M00001,2025-02-01,Medicare Advantage,1
+M00001,2025-03-01,Medicare Advantage,1
+M00001,2025-04-01,Medicare Advantage,1
+M00001,2025-05-01,Medicare Advantage,1
+M00001,2025-06-01,Medicare Advantage,1
+M00001,2025-07-01,Medicare Advantage,1
+M00001,2025-08-01,Medicare Advantage,1
+M00001,2025-09-01,Medicare Advantage,1
+M00001,2025-10-01,Medicare Advantage,1
+M00001,2025-11-01,Medicare Advantage,1
+M00001,2025-12-01,Medicare Advantage,1
+M00002,2025-01-01,Medicaid,1
+M00002,2025-02-01,Medicaid,1
+M00002,2025-03-01,Medicaid,1
+M00002,2025-04-01,Medicaid,1
+M00002,2025-05-01,Medicaid,1
+M00002,2025-06-01,Medicaid,1
+M00002,2025-07-01,Medicaid,1
+M00002,2025-08-01,Medicaid,1
+M00002,2025-09-01,Medicaid,1
+M00002,2025-10-01,Medicaid,1
+M00002,2025-11-01,Medicaid,1
+M00002,2025-12-01,Medicaid,1
+M00003,2025-01-01,Medicaid,1
+M00003,2025-02-01,Medicaid,1
+M00003,2025-03-01,Medicaid,1
+M00003,2025-04-01,Medicaid,1
+M00003,2025-05-01,Medicaid,1
+M00003,2025-06-01,Medicaid,1
+M00003,2025-07-01,Medicaid,1
+M00003,2025-08-01,Medicaid,1
+M00003,2025-09-01,Medicaid,1
+M00003,2025-10-01,Medicaid,1
+M00003,2025-11-01,Medicaid,1
+M00003,2025-12-01,Medicaid,1
+M00004,2025-01-01,Medicaid,1
+M00004,2025-02-01,Medicaid,1
+M00004,2025-03-01,Medicaid,1
+M00004,2025-04-01,Medicaid,1
+M00004,2025-05-01,Medicaid,1
+M00004,2025-06-01,Medicaid,1
+M00004,2025-07-01,Medicaid,1
+M00004,2025-08-01,Medicaid,1
+M00004,2025-09-01,Medicaid,1
+M00004,2025-10-01,Medicaid,1
+M00004,2025-11-01,Medicaid,1
+M00004,2025-12-01,Medicaid,1
+M00005,2025-01-01,Medicaid,1
+M00005,2025-02-01,Medicaid,1
+M00005,2025-03-01,Medicaid,1
+M00005,2025-04-01,Medicaid,1
+M00005,2025-05-01,Medicaid,1
+M00005,2025-06-01,Medicaid,1
+M00005,2025-07-01,Medicaid,1
+M00005,2025-08-01,Medicaid,1
+M00005,2025-09-01,Medicaid,1
+M00005,2025-10-01,Medicaid,1
+M00005,2025-11-01,Medicaid,1
+M00005,2025-12-01,Medicaid,1
+M00006,2025-01-01,Medicaid,1
+M00006,2025-02-01,Medicaid,1
+M00006,2025-03-01,Medicaid,1
+M00006,2025-04-01,Medicaid,1
+M00006,2025-05-01,Medicaid,1
+M00006,2025-06-01,Medicaid,1
+M00006,2025-07-01,Medicaid,1
+M00006,2025-08-01,Medicaid,1
+M00006,2025-09-01,Medicaid,1
+M00006,2025-10-01,Medicaid,1
+M00006,2025-11-01,Medicaid,1
+M00006,2025-12-01,Medicaid,1
+M00007,2025-01-01,Commercial,1
+M00007,2025-02-01,Commercial,1
+M00007,2025-03-01,Commercial,1
+M00007,2025-04-01,Commercial,1
+M00007,2025-05-01,Commercial,1
+M00007,2025-06-01,Commercial,1
+M00007,2025-07-01,Commercial,1
+M00007,2025-08-01,Commercial,1
+M00007,2025-09-01,Commercial,1
+M00007,2025-10-01,Commercial,1
+M00007,2025-11-01,Commercial,1
+M00007,2025-12-01,Commercial,1
+M00008,2025-01-01,Medicaid,1
+M00008,2025-02-01,Medicaid,1
+M00008,2025-03-01,Medicaid,1
+M00008,2025-04-01,Medicaid,1
+M00008,2025-05-01,Medicaid,1
+M00008,2025-06-01,Medicaid,1
+M00008,2025-07-01,Medicaid,1
+M00008,2025-08-01,Medicaid,1
+M00008,2025-09-01,Medicaid,1
+M00008,2025-10-01,Medicaid,1
+M00008,2025-11-01,Medicaid,1
+M00008,2025-12-01,Medicaid,1
+M00009,2025-01-01,Commercial,1
+M00009,2025-02-01,Commercial,1
+M00009,2025-03-01,Commercial,1
+M00009,2025-04-01,Commercial,1
+M00009,2025-05-01,Commercial,1
+M00009,2025-06-01,Commercial,1
+M00009,2025-07-01,Commercial,1
+M00009,2025-08-01,Commercial,1
+M00009,2025-09-01,Commercial,1
+M00009,2025-10-01,Commercial,1
+M00009,2025-11-01,Commercial,1
+M00009,2025-12-01,Commercial,1
+M00010,2025-01-01,Commercial,1
+M00010,2025-02-01,Commercial,1
+M00010,2025-03-01,Commercial,1
+M00010,2025-04-01,Commercial,1
+M00010,2025-05-01,Commercial,1
+M00010,2025-06-01,Commercial,1
+M00010,2025-07-01,Commercial,1
+M00010,2025-08-01,Commercial,1
+M00010,2025-09-01,Commercial,1
+M00010,2025-10-01,Commercial,1
+M00010,2025-11-01,Commercial,1
+M00010,2025-12-01,Commercial,1
+M00011,2025-01-01,Commercial,1
+M00011,2025-02-01,Commercial,1
+M00011,2025-03-01,Commercial,1
+M00011,2025-04-01,Commercial,1
+M00011,2025-05-01,Commercial,1
+M00011,2025-06-01,Commercial,1
+M00011,2025-07-01,Commercial,1
+M00011,2025-08-01,Commercial,1
+M00011,2025-09-01,Commercial,1
+M00011,2025-10-01,Commercial,1
+M00011,2025-11-01,Commercial,1
+M00011,2025-12-01,Commercial,1
+M00012,2025-01-01,Commercial,1
+M00012,2025-02-01,Commercial,1
+M00012,2025-03-01,Commercial,1
+M00012,2025-04-01,Commercial,1
+M00012,2025-05-01,Commercial,1
+M00012,2025-06-01,Commercial,1
+M00012,2025-07-01,Commercial,1
+M00012,2025-08-01,Commercial,1
+M00012,2025-09-01,Commercial,1
+M00012,2025-10-01,Commercial,1
+M00012,2025-11-01,Commercial,1
+M00012,2025-12-01,Commercial,1
+M00013,2025-01-01,Medicare Advantage,1
+M00013,2025-02-01,Medicare Advantage,1
+M00013,2025-03-01,Medicare Advantage,1
+M00013,2025-04-01,Medicare Advantage,1
+M00013,2025-05-01,Medicare Advantage,1
+M00013,2025-06-01,Medicare Advantage,1
+M00013,2025-07-01,Medicare Advantage,1
+M00013,2025-08-01,Medicare Advantage,1
+M00013,2025-09-01,Medicare Advantage,1
+M00013,2025-10-01,Medicare Advantage,1
+M00013,2025-11-01,Medicare Advantage,1
+M00013,2025-12-01,Medicare Advantage,1
+M00014,2025-01-01,Commercial,1
+M00014,2025-02-01,Commercial,1
+M00014,2025-03-01,Commercial,1
+M00014,2025-04-01,Commercial,1
+M00014,2025-05-01,Commercial,1
+M00014,2025-06-01,Commercial,1
+M00014,2025-07-01,Commercial,1
+M00014,2025-08-01,Commercial,1
+M00014,2025-09-01,Commercial,1
+M00014,2025-10-01,Commercial,1
+M00014,2025-11-01,Commercial,1
+M00014,2025-12-01,Commercial,1
+M00015,2025-01-01,Medicare Advantage,1
+M00015,2025-02-01,Medicare Advantage,1
+M00015,2025-03-01,Medicare Advantage,1
+M00015,2025-04-01,Medicare Advantage,1
+M00015,2025-05-01,Medicare Advantage,1
+M00015,2025-06-01,Medicare Advantage,1
+M00015,2025-07-01,Medicare Advantage,1
+M00015,2025-08-01,Medicare Advantage,1
+M00015,2025-09-01,Medicare Advantage,1
+M00015,2025-10-01,Medicare Advantage,1
+M00015,2025-11-01,Medicare Advantage,1
+M00015,2025-12-01,Medicare Advantage,1
+M00016,2025-01-01,Medicare Advantage,1
+M00016,2025-02-01,Medicare Advantage,1
+M00016,2025-03-01,Medicare Advantage,1
+M00016,2025-04-01,Medicare Advantage,1
+M00016,2025-05-01,Medicare Advantage,1
+M00016,2025-06-01,Medicare Advantage,1
+M00016,2025-07-01,Medicare Advantage,1
+M00016,2025-08-01,Medicare Advantage,1
+M00016,2025-09-01,Medicare Advantage,1
+M00016,2025-10-01,Medicare Advantage,1
+M00016,2025-11-01,Medicare Advantage,1
+M00016,2025-12-01,Medicare Advantage,1
+M00017,2025-01-01,Medicare Advantage,1
+M00017,2025-02-01,Medicare Advantage,1
+M00017,2025-03-01,Medicare Advantage,1
+M00017,2025-04-01,Medicare Advantage,1
+M00017,2025-05-01,Medicare Advantage,1
+M00017,2025-06-01,Medicare Advantage,1
+M00017,2025-07-01,Medicare Advantage,1
+M00017,2025-08-01,Medicare Advantage,1
+M00017,2025-09-01,Medicare Advantage,1
+M00017,2025-10-01,Medicare Advantage,1
+M00017,2025-11-01,Medicare Advantage,1
+M00017,2025-12-01,Medicare Advantage,1
+M00018,2025-01-01,Medicare Advantage,1
+M00018,2025-02-01,Medicare Advantage,1
+M00018,2025-03-01,Medicare Advantage,1
+M00018,2025-04-01,Medicare Advantage,1
+M00018,2025-05-01,Medicare Advantage,1
+M00018,2025-06-01,Medicare Advantage,1
+M00018,2025-07-01,Medicare Advantage,1
+M00018,2025-08-01,Medicare Advantage,1
+M00018,2025-09-01,Medicare Advantage,1
+M00018,2025-10-01,Medicare Advantage,1
+M00018,2025-11-01,Medicare Advantage,1
+M00018,2025-12-01,Medicare Advantage,1
+M00019,2025-01-01,Commercial,1
+M00019,2025-02-01,Commercial,1
+M00019,2025-03-01,Commercial,1
+M00019,2025-04-01,Commercial,1
+M00019,2025-05-01,Commercial,1
+M00019,2025-06-01,Commercial,1
+M00019,2025-07-01,Commercial,1
+M00019,2025-08-01,Commercial,1
+M00019,2025-09-01,Commercial,1
+M00019,2025-10-01,Commercial,1
+M00019,2025-11-01,Commercial,1
+M00019,2025-12-01,Commercial,1
+M00020,2025-01-01,Commercial,1
+M00020,2025-02-01,Commercial,1
+M00020,2025-03-01,Commercial,1
+M00020,2025-04-01,Commercial,1
+M00020,2025-05-01,Commercial,1
+M00020,2025-06-01,Commercial,1
+M00020,2025-07-01,Commercial,1
+M00020,2025-08-01,Commercial,1
+M00020,2025-09-01,Commercial,1
+M00020,2025-10-01,Commercial,1
+M00020,2025-11-01,Commercial,1
+M00020,2025-12-01,Commercial,1
+M00021,2025-01-01,Medicaid,1
+M00021,2025-02-01,Medicaid,1
+M00021,2025-03-01,Medicaid,1
+M00021,2025-04-01,Medicaid,1
+M00021,2025-05-01,Medicaid,1
+M00021,2025-06-01,Medicaid,1
+M00021,2025-07-01,Medicaid,1
+M00021,2025-08-01,Medicaid,1
+M00021,2025-09-01,Medicaid,1
+M00021,2025-10-01,Medicaid,1
+M00021,2025-11-01,Medicaid,1
+M00021,2025-12-01,Medicaid,1
+M00022,2025-01-01,Medicare Advantage,1
+M00022,2025-02-01,Medicare Advantage,1
+M00022,2025-03-01,Medicare Advantage,1
+M00022,2025-04-01,Medicare Advantage,1
+M00022,2025-05-01,Medicare Advantage,1
+M00022,2025-06-01,Medicare Advantage,1
+M00022,2025-07-01,Medicare Advantage,1
+M00022,2025-08-01,Medicare Advantage,1
+M00022,2025-09-01,Medicare Advantage,1
+M00022,2025-10-01,Medicare Advantage,1
+M00022,2025-11-01,Medicare Advantage,1
+M00022,2025-12-01,Medicare Advantage,1
+M00023,2025-01-01,Medicare Advantage,1
+M00023,2025-02-01,Medicare Advantage,1
+M00023,2025-03-01,Medicare Advantage,1
+M00023,2025-04-01,Medicare Advantage,1
+M00023,2025-05-01,Medicare Advantage,1
+M00023,2025-06-01,Medicare Advantage,1
+M00023,2025-07-01,Medicare Advantage,1
+M00023,2025-08-01,Medicare Advantage,1
+M00023,2025-09-01,Medicare Advantage,1
+M00023,2025-10-01,Medicare Advantage,1
+M00023,2025-11-01,Medicare Advantage,1
+M00023,2025-12-01,Medicare Advantage,1
+M00024,2025-01-01,Medicaid,1
+M00024,2025-02-01,Medicaid,1
+M00024,2025-03-01,Medicaid,1
+M00024,2025-04-01,Medicaid,1
+M00024,2025-05-01,Medicaid,1
+M00024,2025-06-01,Medicaid,1
+M00024,2025-07-01,Medicaid,1
+M00024,2025-08-01,Medicaid,1
+M00024,2025-09-01,Medicaid,1
+M00024,2025-10-01,Medicaid,1
+M00024,2025-11-01,Medicaid,1
+M00024,2025-12-01,Medicaid,1
+M00025,2025-01-01,Medicare Advantage,1
+M00025,2025-02-01,Medicare Advantage,1
+M00025,2025-03-01,Medicare Advantage,1
+M00025,2025-04-01,Medicare Advantage,1
+M00025,2025-05-01,Medicare Advantage,1
+M00025,2025-06-01,Medicare Advantage,1
+M00025,2025-07-01,Medicare Advantage,1
+M00025,2025-08-01,Medicare Advantage,1
+M00025,2025-09-01,Medicare Advantage,1
+M00025,2025-10-01,Medicare Advantage,1
+M00025,2025-11-01,Medicare Advantage,1
+M00025,2025-12-01,Medicare Advantage,1
+M00026,2025-01-01,Medicaid,1
+M00026,2025-02-01,Medicaid,1
+M00026,2025-03-01,Medicaid,1
+M00026,2025-04-01,Medicaid,1
+M00026,2025-05-01,Medicaid,1
+M00026,2025-06-01,Medicaid,1
+M00026,2025-07-01,Medicaid,1
+M00026,2025-08-01,Medicaid,1
+M00026,2025-09-01,Medicaid,1
+M00026,2025-10-01,Medicaid,1
+M00026,2025-11-01,Medicaid,1
+M00026,2025-12-01,Medicaid,1
+M00027,2025-01-01,Medicare Advantage,1
+M00027,2025-02-01,Medicare Advantage,1
+M00027,2025-03-01,Medicare Advantage,1
+M00027,2025-04-01,Medicare Advantage,1
+M00027,2025-05-01,Medicare Advantage,1
+M00027,2025-06-01,Medicare Advantage,1
+M00027,2025-07-01,Medicare Advantage,1
+M00027,2025-08-01,Medicare Advantage,1
+M00027,2025-09-01,Medicare Advantage,1
+M00027,2025-10-01,Medicare Advantage,1
+M00027,2025-11-01,Medicare Advantage,1
+M00027,2025-12-01,Medicare Advantage,1
+M00028,2025-01-01,Medicaid,1
+M00028,2025-02-01,Medicaid,1
+M00028,2025-03-01,Medicaid,1
+M00028,2025-04-01,Medicaid,1
+M00028,2025-05-01,Medicaid,1
+M00028,2025-06-01,Medicaid,1
+M00028,2025-07-01,Medicaid,1
+M00028,2025-08-01,Medicaid,1
+M00028,2025-09-01,Medicaid,1
+M00028,2025-10-01,Medicaid,1
+M00028,2025-11-01,Medicaid,1
+M00028,2025-12-01,Medicaid,1
+M00029,2025-01-01,Commercial,1
+M00029,2025-02-01,Commercial,1
+M00029,2025-03-01,Commercial,1
+M00029,2025-04-01,Commercial,1
+M00029,2025-05-01,Commercial,1
+M00029,2025-06-01,Commercial,1
+M00029,2025-07-01,Commercial,1
+M00029,2025-08-01,Commercial,1
+M00029,2025-09-01,Commercial,1
+M00029,2025-10-01,Commercial,1
+M00029,2025-11-01,Commercial,1
+M00029,2025-12-01,Commercial,1
+M00030,2025-01-01,Commercial,1
+M00030,2025-02-01,Commercial,1
+M00030,2025-03-01,Commercial,1
+M00030,2025-04-01,Commercial,1
+M00030,2025-05-01,Commercial,1
+M00030,2025-06-01,Commercial,1
+M00030,2025-07-01,Commercial,1
+M00030,2025-08-01,Commercial,1
+M00030,2025-09-01,Commercial,1
+M00030,2025-10-01,Commercial,1
+M00030,2025-11-01,Commercial,1
+M00030,2025-12-01,Commercial,1
+M00031,2025-01-01,Medicare Advantage,1
+M00031,2025-02-01,Medicare Advantage,1
+M00031,2025-03-01,Medicare Advantage,1
+M00031,2025-04-01,Medicare Advantage,1
+M00031,2025-05-01,Medicare Advantage,1
+M00031,2025-06-01,Medicare Advantage,1
+M00031,2025-07-01,Medicare Advantage,1
+M00031,2025-08-01,Medicare Advantage,1
+M00031,2025-09-01,Medicare Advantage,1
+M00031,2025-10-01,Medicare Advantage,1
+M00031,2025-11-01,Medicare Advantage,1
+M00031,2025-12-01,Medicare Advantage,1
+M00032,2025-01-01,Medicare Advantage,1
+M00032,2025-02-01,Medicare Advantage,1
+M00032,2025-03-01,Medicare Advantage,1
+M00032,2025-04-01,Medicare Advantage,1
+M00032,2025-05-01,Medicare Advantage,1
+M00032,2025-06-01,Medicare Advantage,1
+M00032,2025-07-01,Medicare Advantage,1
+M00032,2025-08-01,Medicare Advantage,1
+M00032,2025-09-01,Medicare Advantage,1
+M00032,2025-10-01,Medicare Advantage,1
+M00032,2025-11-01,Medicare Advantage,1
+M00032,2025-12-01,Medicare Advantage,1
+M00033,2025-01-01,Medicaid,1
+M00033,2025-02-01,Medicaid,1
+M00033,2025-03-01,Medicaid,1
+M00033,2025-04-01,Medicaid,1
+M00033,2025-05-01,Medicaid,1
+M00033,2025-06-01,Medicaid,1
+M00033,2025-07-01,Medicaid,1
+M00033,2025-08-01,Medicaid,1
+M00033,2025-09-01,Medicaid,1
+M00033,2025-10-01,Medicaid,1
+M00033,2025-11-01,Medicaid,1
+M00033,2025-12-01,Medicaid,1
+M00034,2025-01-01,Medicaid,1
+M00034,2025-02-01,Medicaid,1
+M00034,2025-03-01,Medicaid,1
+M00034,2025-04-01,Medicaid,1
+M00034,2025-05-01,Medicaid,1
+M00034,2025-06-01,Medicaid,1
+M00034,2025-07-01,Medicaid,1
+M00034,2025-08-01,Medicaid,1
+M00034,2025-09-01,Medicaid,1
+M00034,2025-10-01,Medicaid,1
+M00034,2025-11-01,Medicaid,1
+M00034,2025-12-01,Medicaid,1
+M00035,2025-01-01,Medicare Advantage,1
+M00035,2025-02-01,Medicare Advantage,1
+M00035,2025-03-01,Medicare Advantage,1
+M00035,2025-04-01,Medicare Advantage,1
+M00035,2025-05-01,Medicare Advantage,1
+M00035,2025-06-01,Medicare Advantage,1
+M00035,2025-07-01,Medicare Advantage,1
+M00035,2025-08-01,Medicare Advantage,1
+M00035,2025-09-01,Medicare Advantage,1
+M00035,2025-10-01,Medicare Advantage,1
+M00035,2025-11-01,Medicare Advantage,1
+M00035,2025-12-01,Medicare Advantage,1
+M00036,2025-01-01,Medicare Advantage,1
+M00036,2025-02-01,Medicare Advantage,1
+M00036,2025-03-01,Medicare Advantage,1
+M00036,2025-04-01,Medicare Advantage,1
+M00036,2025-05-01,Medicare Advantage,1
+M00036,2025-06-01,Medicare Advantage,1
+M00036,2025-07-01,Medicare Advantage,1
+M00036,2025-08-01,Medicare Advantage,1
+M00036,2025-09-01,Medicare Advantage,1
+M00036,2025-10-01,Medicare Advantage,1
+M00036,2025-11-01,Medicare Advantage,1
+M00036,2025-12-01,Medicare Advantage,1
+M00037,2025-01-01,Commercial,1
+M00037,2025-02-01,Commercial,1
+M00037,2025-03-01,Commercial,1
+M00037,2025-04-01,Commercial,1
+M00037,2025-05-01,Commercial,1
+M00037,2025-06-01,Commercial,1
+M00037,2025-07-01,Commercial,1
+M00037,2025-08-01,Commercial,1
+M00037,2025-09-01,Commercial,1
+M00037,2025-10-01,Commercial,1
+M00037,2025-11-01,Commercial,1
+M00037,2025-12-01,Commercial,1
+M00038,2025-01-01,Medicaid,1
+M00038,2025-02-01,Medicaid,1
+M00038,2025-03-01,Medicaid,1
+M00038,2025-04-01,Medicaid,1
+M00038,2025-05-01,Medicaid,1
+M00038,2025-06-01,Medicaid,1
+M00038,2025-07-01,Medicaid,1
+M00038,2025-08-01,Medicaid,1
+M00038,2025-09-01,Medicaid,1
+M00038,2025-10-01,Medicaid,1
+M00038,2025-11-01,Medicaid,1
+M00038,2025-12-01,Medicaid,1
+M00039,2025-01-01,Commercial,1
+M00039,2025-02-01,Commercial,1
+M00039,2025-03-01,Commercial,1
+M00039,2025-04-01,Commercial,1
+M00039,2025-05-01,Commercial,1
+M00039,2025-06-01,Commercial,1
+M00039,2025-07-01,Commercial,1
+M00039,2025-08-01,Commercial,1
+M00039,2025-09-01,Commercial,1
+M00039,2025-10-01,Commercial,1
+M00039,2025-11-01,Commercial,1
+M00039,2025-12-01,Commercial,1
+M00040,2025-01-01,Medicaid,1
+M00040,2025-02-01,Medicaid,1
+M00040,2025-03-01,Medicaid,1
+M00040,2025-04-01,Medicaid,1
+M00040,2025-05-01,Medicaid,1
+M00040,2025-06-01,Medicaid,1
+M00040,2025-07-01,Medicaid,1
+M00040,2025-08-01,Medicaid,1
+M00040,2025-09-01,Medicaid,1
+M00040,2025-10-01,Medicaid,1
+M00040,2025-11-01,Medicaid,1
+M00040,2025-12-01,Medicaid,1
+M00041,2025-01-01,Commercial,1
+M00041,2025-02-01,Commercial,1
+M00041,2025-03-01,Commercial,1
+M00041,2025-04-01,Commercial,1
+M00041,2025-05-01,Commercial,1
+M00041,2025-06-01,Commercial,1
+M00041,2025-07-01,Commercial,1
+M00041,2025-08-01,Commercial,1
+M00041,2025-09-01,Commercial,1
+M00041,2025-10-01,Commercial,1
+M00041,2025-11-01,Commercial,1
+M00041,2025-12-01,Commercial,1
+M00042,2025-01-01,Medicaid,1
+M00042,2025-02-01,Medicaid,1
+M00042,2025-03-01,Medicaid,1
+M00042,2025-04-01,Medicaid,1
+M00042,2025-05-01,Medicaid,1
+M00042,2025-06-01,Medicaid,1
+M00042,2025-07-01,Medicaid,1
+M00042,2025-08-01,Medicaid,1
+M00042,2025-09-01,Medicaid,1
+M00042,2025-10-01,Medicaid,1
+M00042,2025-11-01,Medicaid,1
+M00042,2025-12-01,Medicaid,1
+M00043,2025-01-01,Medicaid,1
+M00043,2025-02-01,Medicaid,1
+M00043,2025-03-01,Medicaid,1
+M00043,2025-04-01,Medicaid,1
+M00043,2025-05-01,Medicaid,1
+M00043,2025-06-01,Medicaid,1
+M00043,2025-07-01,Medicaid,1
+M00043,2025-08-01,Medicaid,1
+M00043,2025-09-01,Medicaid,1
+M00043,2025-10-01,Medicaid,1
+M00043,2025-11-01,Medicaid,1
+M00043,2025-12-01,Medicaid,1
+M00044,2025-01-01,Medicaid,1
+M00044,2025-02-01,Medicaid,1
+M00044,2025-03-01,Medicaid,1
+M00044,2025-04-01,Medicaid,1
+M00044,2025-05-01,Medicaid,1
+M00044,2025-06-01,Medicaid,1
+M00044,2025-07-01,Medicaid,1
+M00044,2025-08-01,Medicaid,1
+M00044,2025-09-01,Medicaid,1
+M00044,2025-10-01,Medicaid,1
+M00044,2025-11-01,Medicaid,1
+M00044,2025-12-01,Medicaid,1
+M00045,2025-01-01,Commercial,1
+M00045,2025-02-01,Commercial,1
+M00045,2025-03-01,Commercial,1
+M00045,2025-04-01,Commercial,1
+M00045,2025-05-01,Commercial,1
+M00045,2025-06-01,Commercial,1
+M00045,2025-07-01,Commercial,1
+M00045,2025-08-01,Commercial,1
+M00045,2025-09-01,Commercial,1
+M00045,2025-10-01,Commercial,1
+M00045,2025-11-01,Commercial,1
+M00045,2025-12-01,Commercial,1
+M00046,2025-01-01,Commercial,1
+M00046,2025-02-01,Commercial,1
+M00046,2025-03-01,Commercial,1
+M00046,2025-04-01,Commercial,1
+M00046,2025-05-01,Commercial,1
+M00046,2025-06-01,Commercial,1
+M00046,2025-07-01,Commercial,1
+M00046,2025-08-01,Commercial,1
+M00046,2025-09-01,Commercial,1
+M00046,2025-10-01,Commercial,1
+M00046,2025-11-01,Commercial,1
+M00046,2025-12-01,Commercial,1
+M00047,2025-01-01,Commercial,1
+M00047,2025-02-01,Commercial,1
+M00047,2025-03-01,Commercial,1
+M00047,2025-04-01,Commercial,1
+M00047,2025-05-01,Commercial,1
+M00047,2025-06-01,Commercial,1
+M00047,2025-07-01,Commercial,1
+M00047,2025-08-01,Commercial,1
+M00047,2025-09-01,Commercial,1
+M00047,2025-10-01,Commercial,1
+M00047,2025-11-01,Commercial,1
+M00047,2025-12-01,Commercial,1
+M00048,2025-01-01,Medicaid,1
+M00048,2025-02-01,Medicaid,1
+M00048,2025-03-01,Medicaid,1
+M00048,2025-04-01,Medicaid,1
+M00048,2025-05-01,Medicaid,1
+M00048,2025-06-01,Medicaid,1
+M00048,2025-07-01,Medicaid,1
+M00048,2025-08-01,Medicaid,1
+M00048,2025-09-01,Medicaid,1
+M00048,2025-10-01,Medicaid,1
+M00048,2025-11-01,Medicaid,1
+M00048,2025-12-01,Medicaid,1
+M00049,2025-01-01,Commercial,1
+M00049,2025-02-01,Commercial,1
+M00049,2025-03-01,Commercial,1
+M00049,2025-04-01,Commercial,1
+M00049,2025-05-01,Commercial,1
+M00049,2025-06-01,Commercial,1
+M00049,2025-07-01,Commercial,1
+M00049,2025-08-01,Commercial,1
+M00049,2025-09-01,Commercial,1
+M00049,2025-10-01,Commercial,1
+M00049,2025-11-01,Commercial,1
+M00049,2025-12-01,Commercial,1
+M00050,2025-01-01,Commercial,1
+M00050,2025-02-01,Commercial,1
+M00050,2025-03-01,Commercial,1
+M00050,2025-04-01,Commercial,1
+M00050,2025-05-01,Commercial,1
+M00050,2025-06-01,Commercial,1
+M00050,2025-07-01,Commercial,1
+M00050,2025-08-01,Commercial,1
+M00050,2025-09-01,Commercial,1
+M00050,2025-10-01,Commercial,1
+M00050,2025-11-01,Commercial,1
+M00050,2025-12-01,Commercial,1
+M00051,2025-01-01,Commercial,1
+M00051,2025-02-01,Commercial,1
+M00051,2025-03-01,Commercial,1
+M00051,2025-04-01,Commercial,1
+M00051,2025-05-01,Commercial,1
+M00051,2025-06-01,Commercial,1
+M00051,2025-07-01,Commercial,1
+M00051,2025-08-01,Commercial,1
+M00051,2025-09-01,Commercial,1
+M00051,2025-10-01,Commercial,1
+M00051,2025-11-01,Commercial,1
+M00051,2025-12-01,Commercial,1
+M00052,2025-01-01,Commercial,1
+M00052,2025-02-01,Commercial,1
+M00052,2025-03-01,Commercial,1
+M00052,2025-04-01,Commercial,1
+M00052,2025-05-01,Commercial,1
+M00052,2025-06-01,Commercial,1
+M00052,2025-07-01,Commercial,1
+M00052,2025-08-01,Commercial,1
+M00052,2025-09-01,Commercial,1
+M00052,2025-10-01,Commercial,1
+M00052,2025-11-01,Commercial,1
+M00052,2025-12-01,Commercial,1
+M00053,2025-01-01,Commercial,1
+M00053,2025-02-01,Commercial,1
+M00053,2025-03-01,Commercial,1
+M00053,2025-04-01,Commercial,1
+M00053,2025-05-01,Commercial,1
+M00053,2025-06-01,Commercial,1
+M00053,2025-07-01,Commercial,1
+M00053,2025-08-01,Commercial,1
+M00053,2025-09-01,Commercial,1
+M00053,2025-10-01,Commercial,1
+M00053,2025-11-01,Commercial,1
+M00053,2025-12-01,Commercial,1
+M00054,2025-01-01,Medicare Advantage,1
+M00054,2025-02-01,Medicare Advantage,1
+M00054,2025-03-01,Medicare Advantage,1
+M00054,2025-04-01,Medicare Advantage,1
+M00054,2025-05-01,Medicare Advantage,1
+M00054,2025-06-01,Medicare Advantage,1
+M00054,2025-07-01,Medicare Advantage,1
+M00054,2025-08-01,Medicare Advantage,1
+M00054,2025-09-01,Medicare Advantage,1
+M00054,2025-10-01,Medicare Advantage,1
+M00054,2025-11-01,Medicare Advantage,1
+M00054,2025-12-01,Medicare Advantage,1
+M00055,2025-01-01,Medicare Advantage,1
+M00055,2025-02-01,Medicare Advantage,1
+M00055,2025-03-01,Medicare Advantage,1
+M00055,2025-04-01,Medicare Advantage,1
+M00055,2025-05-01,Medicare Advantage,1
+M00055,2025-06-01,Medicare Advantage,1
+M00055,2025-07-01,Medicare Advantage,1
+M00055,2025-08-01,Medicare Advantage,1
+M00055,2025-09-01,Medicare Advantage,1
+M00055,2025-10-01,Medicare Advantage,1
+M00055,2025-11-01,Medicare Advantage,1
+M00055,2025-12-01,Medicare Advantage,1
+M00056,2025-01-01,Medicaid,1
+M00056,2025-02-01,Medicaid,1
+M00056,2025-03-01,Medicaid,1
+M00056,2025-04-01,Medicaid,1
+M00056,2025-05-01,Medicaid,1
+M00056,2025-06-01,Medicaid,1
+M00056,2025-07-01,Medicaid,1
+M00056,2025-08-01,Medicaid,1
+M00056,2025-09-01,Medicaid,1
+M00056,2025-10-01,Medicaid,1
+M00056,2025-11-01,Medicaid,1
+M00056,2025-12-01,Medicaid,1
+M00057,2025-01-01,Medicare Advantage,1
+M00057,2025-02-01,Medicare Advantage,1
+M00057,2025-03-01,Medicare Advantage,1
+M00057,2025-04-01,Medicare Advantage,1
+M00057,2025-05-01,Medicare Advantage,1
+M00057,2025-06-01,Medicare Advantage,1
+M00057,2025-07-01,Medicare Advantage,1
+M00057,2025-08-01,Medicare Advantage,1
+M00057,2025-09-01,Medicare Advantage,1
+M00057,2025-10-01,Medicare Advantage,1
+M00057,2025-11-01,Medicare Advantage,1
+M00057,2025-12-01,Medicare Advantage,1
+M00058,2025-01-01,Medicare Advantage,1
+M00058,2025-02-01,Medicare Advantage,1
+M00058,2025-03-01,Medicare Advantage,1
+M00058,2025-04-01,Medicare Advantage,1
+M00058,2025-05-01,Medicare Advantage,1
+M00058,2025-06-01,Medicare Advantage,1
+M00058,2025-07-01,Medicare Advantage,1
+M00058,2025-08-01,Medicare Advantage,1
+M00058,2025-09-01,Medicare Advantage,1
+M00058,2025-10-01,Medicare Advantage,1
+M00058,2025-11-01,Medicare Advantage,1
+M00058,2025-12-01,Medicare Advantage,1
+M00059,2025-01-01,Commercial,1
+M00059,2025-02-01,Commercial,1
+M00059,2025-03-01,Commercial,1
+M00059,2025-04-01,Commercial,1
+M00059,2025-05-01,Commercial,1
+M00059,2025-06-01,Commercial,1
+M00059,2025-07-01,Commercial,1
+M00059,2025-08-01,Commercial,1
+M00059,2025-09-01,Commercial,1
+M00059,2025-10-01,Commercial,1
+M00059,2025-11-01,Commercial,1
+M00059,2025-12-01,Commercial,1
+M00060,2025-01-01,Medicaid,1
+M00060,2025-02-01,Medicaid,1
+M00060,2025-03-01,Medicaid,1
+M00060,2025-04-01,Medicaid,1
+M00060,2025-05-01,Medicaid,1
+M00060,2025-06-01,Medicaid,1
+M00060,2025-07-01,Medicaid,1
+M00060,2025-08-01,Medicaid,1
+M00060,2025-09-01,Medicaid,1
+M00060,2025-10-01,Medicaid,1
+M00060,2025-11-01,Medicaid,1
+M00060,2025-12-01,Medicaid,1
+M00061,2025-01-01,Medicare Advantage,1
+M00061,2025-02-01,Medicare Advantage,1
+M00061,2025-03-01,Medicare Advantage,1
+M00061,2025-04-01,Medicare Advantage,1
+M00061,2025-05-01,Medicare Advantage,1
+M00061,2025-06-01,Medicare Advantage,1
+M00061,2025-07-01,Medicare Advantage,1
+M00061,2025-08-01,Medicare Advantage,1
+M00061,2025-09-01,Medicare Advantage,1
+M00061,2025-10-01,Medicare Advantage,1
+M00061,2025-11-01,Medicare Advantage,1
+M00061,2025-12-01,Medicare Advantage,1
+M00062,2025-01-01,Commercial,1
+M00062,2025-02-01,Commercial,1
+M00062,2025-03-01,Commercial,1
+M00062,2025-04-01,Commercial,1
+M00062,2025-05-01,Commercial,1
+M00062,2025-06-01,Commercial,1
+M00062,2025-07-01,Commercial,1
+M00062,2025-08-01,Commercial,1
+M00062,2025-09-01,Commercial,1
+M00062,2025-10-01,Commercial,1
+M00062,2025-11-01,Commercial,1
+M00062,2025-12-01,Commercial,1
+M00063,2025-01-01,Commercial,1
+M00063,2025-02-01,Commercial,1
+M00063,2025-03-01,Commercial,1
+M00063,2025-04-01,Commercial,1
+M00063,2025-05-01,Commercial,1
+M00063,2025-06-01,Commercial,1
+M00063,2025-07-01,Commercial,1
+M00063,2025-08-01,Commercial,1
+M00063,2025-09-01,Commercial,1
+M00063,2025-10-01,Commercial,1
+M00063,2025-11-01,Commercial,1
+M00063,2025-12-01,Commercial,1
+M00064,2025-01-01,Commercial,1
+M00064,2025-02-01,Commercial,1
+M00064,2025-03-01,Commercial,1
+M00064,2025-04-01,Commercial,1
+M00064,2025-05-01,Commercial,1
+M00064,2025-06-01,Commercial,1
+M00064,2025-07-01,Commercial,1
+M00064,2025-08-01,Commercial,1
+M00064,2025-09-01,Commercial,1
+M00064,2025-10-01,Commercial,1
+M00064,2025-11-01,Commercial,1
+M00064,2025-12-01,Commercial,1
+M00065,2025-01-01,Commercial,1
+M00065,2025-02-01,Commercial,1
+M00065,2025-03-01,Commercial,1
+M00065,2025-04-01,Commercial,1
+M00065,2025-05-01,Commercial,1
+M00065,2025-06-01,Commercial,1
+M00065,2025-07-01,Commercial,1
+M00065,2025-08-01,Commercial,1
+M00065,2025-09-01,Commercial,1
+M00065,2025-10-01,Commercial,1
+M00065,2025-11-01,Commercial,1
+M00065,2025-12-01,Commercial,1
+M00066,2025-01-01,Medicaid,1
+M00066,2025-02-01,Medicaid,1
+M00066,2025-03-01,Medicaid,1
+M00066,2025-04-01,Medicaid,1
+M00066,2025-05-01,Medicaid,1
+M00066,2025-06-01,Medicaid,1
+M00066,2025-07-01,Medicaid,1
+M00066,2025-08-01,Medicaid,1
+M00066,2025-09-01,Medicaid,1
+M00066,2025-10-01,Medicaid,1
+M00066,2025-11-01,Medicaid,1
+M00066,2025-12-01,Medicaid,1
+M00067,2025-01-01,Commercial,1
+M00067,2025-02-01,Commercial,1
+M00067,2025-03-01,Commercial,1
+M00067,2025-04-01,Commercial,1
+M00067,2025-05-01,Commercial,1
+M00067,2025-06-01,Commercial,1
+M00067,2025-07-01,Commercial,1
+M00067,2025-08-01,Commercial,1
+M00067,2025-09-01,Commercial,1
+M00067,2025-10-01,Commercial,1
+M00067,2025-11-01,Commercial,1
+M00067,2025-12-01,Commercial,1
+M00068,2025-01-01,Medicare Advantage,1
+M00068,2025-02-01,Medicare Advantage,1
+M00068,2025-03-01,Medicare Advantage,1
+M00068,2025-04-01,Medicare Advantage,1
+M00068,2025-05-01,Medicare Advantage,1
+M00068,2025-06-01,Medicare Advantage,1
+M00068,2025-07-01,Medicare Advantage,1
+M00068,2025-08-01,Medicare Advantage,1
+M00068,2025-09-01,Medicare Advantage,1
+M00068,2025-10-01,Medicare Advantage,1
+M00068,2025-11-01,Medicare Advantage,1
+M00068,2025-12-01,Medicare Advantage,1
+M00069,2025-01-01,Medicaid,1
+M00069,2025-02-01,Medicaid,1
+M00069,2025-03-01,Medicaid,1
+M00069,2025-04-01,Medicaid,1
+M00069,2025-05-01,Medicaid,1
+M00069,2025-06-01,Medicaid,1
+M00069,2025-07-01,Medicaid,1
+M00069,2025-08-01,Medicaid,1
+M00069,2025-09-01,Medicaid,1
+M00069,2025-10-01,Medicaid,1
+M00069,2025-11-01,Medicaid,1
+M00069,2025-12-01,Medicaid,1
+M00070,2025-01-01,Medicaid,1
+M00070,2025-02-01,Medicaid,1
+M00070,2025-03-01,Medicaid,1
+M00070,2025-04-01,Medicaid,1
+M00070,2025-05-01,Medicaid,1
+M00070,2025-06-01,Medicaid,1
+M00070,2025-07-01,Medicaid,1
+M00070,2025-08-01,Medicaid,1
+M00070,2025-09-01,Medicaid,1
+M00070,2025-10-01,Medicaid,1
+M00070,2025-11-01,Medicaid,1
+M00070,2025-12-01,Medicaid,1
+M00071,2025-01-01,Commercial,1
+M00071,2025-02-01,Commercial,1
+M00071,2025-03-01,Commercial,1
+M00071,2025-04-01,Commercial,1
+M00071,2025-05-01,Commercial,1
+M00071,2025-06-01,Commercial,1
+M00071,2025-07-01,Commercial,1
+M00071,2025-08-01,Commercial,1
+M00071,2025-09-01,Commercial,1
+M00071,2025-10-01,Commercial,1
+M00071,2025-11-01,Commercial,1
+M00071,2025-12-01,Commercial,1
+M00072,2025-01-01,Medicaid,1
+M00072,2025-02-01,Medicaid,1
+M00072,2025-03-01,Medicaid,1
+M00072,2025-04-01,Medicaid,1
+M00072,2025-05-01,Medicaid,1
+M00072,2025-06-01,Medicaid,1
+M00072,2025-07-01,Medicaid,1
+M00072,2025-08-01,Medicaid,1
+M00072,2025-09-01,Medicaid,1
+M00072,2025-10-01,Medicaid,1
+M00072,2025-11-01,Medicaid,1
+M00072,2025-12-01,Medicaid,1
+M00073,2025-01-01,Commercial,1
+M00073,2025-02-01,Commercial,1
+M00073,2025-03-01,Commercial,1
+M00073,2025-04-01,Commercial,1
+M00073,2025-05-01,Commercial,1
+M00073,2025-06-01,Commercial,1
+M00073,2025-07-01,Commercial,1
+M00073,2025-08-01,Commercial,1
+M00073,2025-09-01,Commercial,1
+M00073,2025-10-01,Commercial,1
+M00073,2025-11-01,Commercial,1
+M00073,2025-12-01,Commercial,1
+M00074,2025-01-01,Commercial,1
+M00074,2025-02-01,Commercial,1
+M00074,2025-03-01,Commercial,1
+M00074,2025-04-01,Commercial,1
+M00074,2025-05-01,Commercial,1
+M00074,2025-06-01,Commercial,1
+M00074,2025-07-01,Commercial,1
+M00074,2025-08-01,Commercial,1
+M00074,2025-09-01,Commercial,1
+M00074,2025-10-01,Commercial,1
+M00074,2025-11-01,Commercial,1
+M00074,2025-12-01,Commercial,1
+M00075,2025-01-01,Commercial,1
+M00075,2025-02-01,Commercial,1
+M00075,2025-03-01,Commercial,1
+M00075,2025-04-01,Commercial,1
+M00075,2025-05-01,Commercial,1
+M00075,2025-06-01,Commercial,1
+M00075,2025-07-01,Commercial,1
+M00075,2025-08-01,Commercial,1
+M00075,2025-09-01,Commercial,1
+M00075,2025-10-01,Commercial,1
+M00075,2025-11-01,Commercial,1
+M00075,2025-12-01,Commercial,1
+M00076,2025-01-01,Commercial,1
+M00076,2025-02-01,Commercial,1
+M00076,2025-03-01,Commercial,1
+M00076,2025-04-01,Commercial,1
+M00076,2025-05-01,Commercial,1
+M00076,2025-06-01,Commercial,1
+M00076,2025-07-01,Commercial,1
+M00076,2025-08-01,Commercial,1
+M00076,2025-09-01,Commercial,1
+M00076,2025-10-01,Commercial,1
+M00076,2025-11-01,Commercial,1
+M00076,2025-12-01,Commercial,1
+M00077,2025-01-01,Medicare Advantage,1
+M00077,2025-02-01,Medicare Advantage,1
+M00077,2025-03-01,Medicare Advantage,1
+M00077,2025-04-01,Medicare Advantage,1
+M00077,2025-05-01,Medicare Advantage,1
+M00077,2025-06-01,Medicare Advantage,1
+M00077,2025-07-01,Medicare Advantage,1
+M00077,2025-08-01,Medicare Advantage,1
+M00077,2025-09-01,Medicare Advantage,1
+M00077,2025-10-01,Medicare Advantage,1
+M00077,2025-11-01,Medicare Advantage,1
+M00077,2025-12-01,Medicare Advantage,1
+M00078,2025-01-01,Medicaid,1
+M00078,2025-02-01,Medicaid,1
+M00078,2025-03-01,Medicaid,1
+M00078,2025-04-01,Medicaid,1
+M00078,2025-05-01,Medicaid,1
+M00078,2025-06-01,Medicaid,1
+M00078,2025-07-01,Medicaid,1
+M00078,2025-08-01,Medicaid,1
+M00078,2025-09-01,Medicaid,1
+M00078,2025-10-01,Medicaid,1
+M00078,2025-11-01,Medicaid,1
+M00078,2025-12-01,Medicaid,1
+M00079,2025-01-01,Medicaid,1
+M00079,2025-02-01,Medicaid,1
+M00079,2025-03-01,Medicaid,1
+M00079,2025-04-01,Medicaid,1
+M00079,2025-05-01,Medicaid,1
+M00079,2025-06-01,Medicaid,1
+M00079,2025-07-01,Medicaid,1
+M00079,2025-08-01,Medicaid,1
+M00079,2025-09-01,Medicaid,1
+M00079,2025-10-01,Medicaid,1
+M00079,2025-11-01,Medicaid,1
+M00079,2025-12-01,Medicaid,1
+M00080,2025-01-01,Medicare Advantage,1
+M00080,2025-02-01,Medicare Advantage,1
+M00080,2025-03-01,Medicare Advantage,1
+M00080,2025-04-01,Medicare Advantage,1
+M00080,2025-05-01,Medicare Advantage,1
+M00080,2025-06-01,Medicare Advantage,1
+M00080,2025-07-01,Medicare Advantage,1
+M00080,2025-08-01,Medicare Advantage,1
+M00080,2025-09-01,Medicare Advantage,1
+M00080,2025-10-01,Medicare Advantage,1
+M00080,2025-11-01,Medicare Advantage,1
+M00080,2025-12-01,Medicare Advantage,1
+M00081,2025-01-01,Medicaid,1
+M00081,2025-02-01,Medicaid,1
+M00081,2025-03-01,Medicaid,1
+M00081,2025-04-01,Medicaid,1
+M00081,2025-05-01,Medicaid,1
+M00081,2025-06-01,Medicaid,1
+M00081,2025-07-01,Medicaid,1
+M00081,2025-08-01,Medicaid,1
+M00081,2025-09-01,Medicaid,1
+M00081,2025-10-01,Medicaid,1
+M00081,2025-11-01,Medicaid,1
+M00081,2025-12-01,Medicaid,1
+M00082,2025-01-01,Medicare Advantage,1
+M00082,2025-02-01,Medicare Advantage,1
+M00082,2025-03-01,Medicare Advantage,1
+M00082,2025-04-01,Medicare Advantage,1
+M00082,2025-05-01,Medicare Advantage,1
+M00082,2025-06-01,Medicare Advantage,1
+M00082,2025-07-01,Medicare Advantage,1
+M00082,2025-08-01,Medicare Advantage,1
+M00082,2025-09-01,Medicare Advantage,1
+M00082,2025-10-01,Medicare Advantage,1
+M00082,2025-11-01,Medicare Advantage,1
+M00082,2025-12-01,Medicare Advantage,1
+M00083,2025-01-01,Medicare Advantage,1
+M00083,2025-02-01,Medicare Advantage,1
+M00083,2025-03-01,Medicare Advantage,1
+M00083,2025-04-01,Medicare Advantage,1
+M00083,2025-05-01,Medicare Advantage,1
+M00083,2025-06-01,Medicare Advantage,1
+M00083,2025-07-01,Medicare Advantage,1
+M00083,2025-08-01,Medicare Advantage,1
+M00083,2025-09-01,Medicare Advantage,1
+M00083,2025-10-01,Medicare Advantage,1
+M00083,2025-11-01,Medicare Advantage,1
+M00083,2025-12-01,Medicare Advantage,1
+M00084,2025-01-01,Medicare Advantage,1
+M00084,2025-02-01,Medicare Advantage,1
+M00084,2025-03-01,Medicare Advantage,1
+M00084,2025-04-01,Medicare Advantage,1
+M00084,2025-05-01,Medicare Advantage,1
+M00084,2025-06-01,Medicare Advantage,1
+M00084,2025-07-01,Medicare Advantage,1
+M00084,2025-08-01,Medicare Advantage,1
+M00084,2025-09-01,Medicare Advantage,1
+M00084,2025-10-01,Medicare Advantage,1
+M00084,2025-11-01,Medicare Advantage,1
+M00084,2025-12-01,Medicare Advantage,1
+M00085,2025-01-01,Medicare Advantage,1
+M00085,2025-02-01,Medicare Advantage,1
+M00085,2025-03-01,Medicare Advantage,1
+M00085,2025-04-01,Medicare Advantage,1
+M00085,2025-05-01,Medicare Advantage,1
+M00085,2025-06-01,Medicare Advantage,1
+M00085,2025-07-01,Medicare Advantage,1
+M00085,2025-08-01,Medicare Advantage,1
+M00085,2025-09-01,Medicare Advantage,1
+M00085,2025-10-01,Medicare Advantage,1
+M00085,2025-11-01,Medicare Advantage,1
+M00085,2025-12-01,Medicare Advantage,1
+M00086,2025-01-01,Commercial,1
+M00086,2025-02-01,Commercial,1
+M00086,2025-03-01,Commercial,1
+M00086,2025-04-01,Commercial,1
+M00086,2025-05-01,Commercial,1
+M00086,2025-06-01,Commercial,1
+M00086,2025-07-01,Commercial,1
+M00086,2025-08-01,Commercial,1
+M00086,2025-09-01,Commercial,1
+M00086,2025-10-01,Commercial,1
+M00086,2025-11-01,Commercial,1
+M00086,2025-12-01,Commercial,1
+M00087,2025-01-01,Medicaid,1
+M00087,2025-02-01,Medicaid,1
+M00087,2025-03-01,Medicaid,1
+M00087,2025-04-01,Medicaid,1
+M00087,2025-05-01,Medicaid,1
+M00087,2025-06-01,Medicaid,1
+M00087,2025-07-01,Medicaid,1
+M00087,2025-08-01,Medicaid,1
+M00087,2025-09-01,Medicaid,1
+M00087,2025-10-01,Medicaid,1
+M00087,2025-11-01,Medicaid,1
+M00087,2025-12-01,Medicaid,1
+M00088,2025-01-01,Medicare Advantage,1
+M00088,2025-02-01,Medicare Advantage,1
+M00088,2025-03-01,Medicare Advantage,1
+M00088,2025-04-01,Medicare Advantage,1
+M00088,2025-05-01,Medicare Advantage,1
+M00088,2025-06-01,Medicare Advantage,1
+M00088,2025-07-01,Medicare Advantage,1
+M00088,2025-08-01,Medicare Advantage,1
+M00088,2025-09-01,Medicare Advantage,1
+M00088,2025-10-01,Medicare Advantage,1
+M00088,2025-11-01,Medicare Advantage,1
+M00088,2025-12-01,Medicare Advantage,1
+M00089,2025-01-01,Medicaid,1
+M00089,2025-02-01,Medicaid,1
+M00089,2025-03-01,Medicaid,1
+M00089,2025-04-01,Medicaid,1
+M00089,2025-05-01,Medicaid,1
+M00089,2025-06-01,Medicaid,1
+M00089,2025-07-01,Medicaid,1
+M00089,2025-08-01,Medicaid,1
+M00089,2025-09-01,Medicaid,1
+M00089,2025-10-01,Medicaid,1
+M00089,2025-11-01,Medicaid,1
+M00089,2025-12-01,Medicaid,1
+M00090,2025-01-01,Medicaid,1
+M00090,2025-02-01,Medicaid,1
+M00090,2025-03-01,Medicaid,1
+M00090,2025-04-01,Medicaid,1
+M00090,2025-05-01,Medicaid,1
+M00090,2025-06-01,Medicaid,1
+M00090,2025-07-01,Medicaid,1
+M00090,2025-08-01,Medicaid,1
+M00090,2025-09-01,Medicaid,1
+M00090,2025-10-01,Medicaid,1
+M00090,2025-11-01,Medicaid,1
+M00090,2025-12-01,Medicaid,1
+M00091,2025-01-01,Medicare Advantage,1
+M00091,2025-02-01,Medicare Advantage,1
+M00091,2025-03-01,Medicare Advantage,1
+M00091,2025-04-01,Medicare Advantage,1
+M00091,2025-05-01,Medicare Advantage,1
+M00091,2025-06-01,Medicare Advantage,1
+M00091,2025-07-01,Medicare Advantage,1
+M00091,2025-08-01,Medicare Advantage,1
+M00091,2025-09-01,Medicare Advantage,1
+M00091,2025-10-01,Medicare Advantage,1
+M00091,2025-11-01,Medicare Advantage,1
+M00091,2025-12-01,Medicare Advantage,1
+M00092,2025-01-01,Medicare Advantage,1
+M00092,2025-02-01,Medicare Advantage,1
+M00092,2025-03-01,Medicare Advantage,1
+M00092,2025-04-01,Medicare Advantage,1
+M00092,2025-05-01,Medicare Advantage,1
+M00092,2025-06-01,Medicare Advantage,1
+M00092,2025-07-01,Medicare Advantage,1
+M00092,2025-08-01,Medicare Advantage,1
+M00092,2025-09-01,Medicare Advantage,1
+M00092,2025-10-01,Medicare Advantage,1
+M00092,2025-11-01,Medicare Advantage,1
+M00092,2025-12-01,Medicare Advantage,1
+M00093,2025-01-01,Medicaid,1
+M00093,2025-02-01,Medicaid,1
+M00093,2025-03-01,Medicaid,1
+M00093,2025-04-01,Medicaid,1
+M00093,2025-05-01,Medicaid,1
+M00093,2025-06-01,Medicaid,1
+M00093,2025-07-01,Medicaid,1
+M00093,2025-08-01,Medicaid,1
+M00093,2025-09-01,Medicaid,1
+M00093,2025-10-01,Medicaid,1
+M00093,2025-11-01,Medicaid,1
+M00093,2025-12-01,Medicaid,1
+M00094,2025-01-01,Commercial,1
+M00094,2025-02-01,Commercial,1
+M00094,2025-03-01,Commercial,1
+M00094,2025-04-01,Commercial,1
+M00094,2025-05-01,Commercial,1
+M00094,2025-06-01,Commercial,1
+M00094,2025-07-01,Commercial,1
+M00094,2025-08-01,Commercial,1
+M00094,2025-09-01,Commercial,1
+M00094,2025-10-01,Commercial,1
+M00094,2025-11-01,Commercial,1
+M00094,2025-12-01,Commercial,1
+M00095,2025-01-01,Medicaid,1
+M00095,2025-02-01,Medicaid,1
+M00095,2025-03-01,Medicaid,1
+M00095,2025-04-01,Medicaid,1
+M00095,2025-05-01,Medicaid,1
+M00095,2025-06-01,Medicaid,1
+M00095,2025-07-01,Medicaid,1
+M00095,2025-08-01,Medicaid,1
+M00095,2025-09-01,Medicaid,1
+M00095,2025-10-01,Medicaid,1
+M00095,2025-11-01,Medicaid,1
+M00095,2025-12-01,Medicaid,1
+M00096,2025-01-01,Commercial,1
+M00096,2025-02-01,Commercial,1
+M00096,2025-03-01,Commercial,1
+M00096,2025-04-01,Commercial,1
+M00096,2025-05-01,Commercial,1
+M00096,2025-06-01,Commercial,1
+M00096,2025-07-01,Commercial,1
+M00096,2025-08-01,Commercial,1
+M00096,2025-09-01,Commercial,1
+M00096,2025-10-01,Commercial,1
+M00096,2025-11-01,Commercial,1
+M00096,2025-12-01,Commercial,1
+M00097,2025-01-01,Medicare Advantage,1
+M00097,2025-02-01,Medicare Advantage,1
+M00097,2025-03-01,Medicare Advantage,1
+M00097,2025-04-01,Medicare Advantage,1
+M00097,2025-05-01,Medicare Advantage,1
+M00097,2025-06-01,Medicare Advantage,1
+M00097,2025-07-01,Medicare Advantage,1
+M00097,2025-08-01,Medicare Advantage,1
+M00097,2025-09-01,Medicare Advantage,1
+M00097,2025-10-01,Medicare Advantage,1
+M00097,2025-11-01,Medicare Advantage,1
+M00097,2025-12-01,Medicare Advantage,1
+M00098,2025-01-01,Commercial,1
+M00098,2025-02-01,Commercial,1
+M00098,2025-03-01,Commercial,1
+M00098,2025-04-01,Commercial,1
+M00098,2025-05-01,Commercial,1
+M00098,2025-06-01,Commercial,1
+M00098,2025-07-01,Commercial,1
+M00098,2025-08-01,Commercial,1
+M00098,2025-09-01,Commercial,1
+M00098,2025-10-01,Commercial,1
+M00098,2025-11-01,Commercial,1
+M00098,2025-12-01,Commercial,1
+M00099,2025-01-01,Commercial,1
+M00099,2025-02-01,Commercial,1
+M00099,2025-03-01,Commercial,1
+M00099,2025-04-01,Commercial,1
+M00099,2025-05-01,Commercial,1
+M00099,2025-06-01,Commercial,1
+M00099,2025-07-01,Commercial,1
+M00099,2025-08-01,Commercial,1
+M00099,2025-09-01,Commercial,1
+M00099,2025-10-01,Commercial,1
+M00099,2025-11-01,Commercial,1
+M00099,2025-12-01,Commercial,1
+M00100,2025-01-01,Medicaid,1
+M00100,2025-02-01,Medicaid,1
+M00100,2025-03-01,Medicaid,1
+M00100,2025-04-01,Medicaid,1
+M00100,2025-05-01,Medicaid,1
+M00100,2025-06-01,Medicaid,1
+M00100,2025-07-01,Medicaid,1
+M00100,2025-08-01,Medicaid,1
+M00100,2025-09-01,Medicaid,1
+M00100,2025-10-01,Medicaid,1
+M00100,2025-11-01,Medicaid,1
+M00100,2025-12-01,Medicaid,1

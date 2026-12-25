@@ -1,0 +1,27 @@
+﻿Manuscript_table,Gate,Acceptance condition
+103,Scope,"Period, population, grain and approved input versions recorded."
+103,Key checks,Unique dimension keys; duplicate fact keys reviewed; unmatched joins quantified.
+103,Date checks,Dates parse correctly; missing and negative intervals investigated; fixed as-of date documented.
+103,Completeness,Missing required fields flagged; no unsupported imputation.
+103,Amount checks,Record count and sum reconcile before/after transformations.
+103,Denominator,Zero or unavailable denominator reported as not calculable or REVIEW.
+103,Rates,Aggregate numerator / aggregate denominator; check weighting and units.
+103,Formula review,"Inspect references, copy-down range, external links and error cells."
+103,Filters,Clear all filters; reconcile total; test each selector.
+103,Independent result,Compare with a separate calculation or established source control.
+103,Exceptions,"Log, resolve or explicitly approve every material exception."
+103,Release,"Record preparer, reviewer, version, date and outstanding limitations."
+104,Classify,"Determine whether data is synthetic, de-identified or PHI; confirm authorized purpose."
+104,Minimize,"Only necessary fields, rows and context; no secrets or credentials in prompts."
+104,Protect,"Approved secure storage, access, encryption and controlled sharing."
+104,De-identify,Use an approved method if release requires de-identification; limited data set remains PHI.
+104,Verify,"Inspect hidden sheets, caches, models, queries, comments, metadata, links and history; rebuild a clean extract when required."
+104,Authorize,"Confirm service, feature, tenant/role, downstream processors, data flow, retention, and applicable agreements before access."
+104,Validate,"Review generated formulas, calculations, interpretations and proposed changes; require human approval."
+104,Stop condition,"Unknown classification, missing authorization, unexpected edit, disclosure or failed control: stop and escalate as applicable."
+105,Input,"Record synthetic dataset and workbook version, scope, prompt and requested action."
+105,Service,"Record product, model if exposed, version, date, permissions and integration route."
+105,Output,"Record proposed and actual changes, formula ranges, unsupported tasks and whether tool edited or advised."
+105,Tests,"Compare to independent expected results and include missing, zero, duplicate and boundary tests."
+105,Decision,"Accept, revise or reject; record why and who approved."
+105,Audit,Retain evidence according to approved retention rules; do not include PHI in public companion logs.

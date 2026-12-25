@@ -1,0 +1,2 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+13,29,Build the capstone from separately aggregated sources,29,"M1 paid $300, eligible 2, met 1; M2 paid $50, eligible 1, met 0. Total $350, eligible 3, met 1, performance 33.33%, gaps 2.",Reference results checked separately; native Excel and AI execution pending

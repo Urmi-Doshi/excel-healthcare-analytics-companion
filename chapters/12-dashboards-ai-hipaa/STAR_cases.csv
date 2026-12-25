@@ -1,0 +1,3 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+27,12,AI-assisted dashboard,Finance; Quality; Encounters,Compare with manual verified calculations
+28,12,Validate AI outputs,Claims_Raw; Eligibility; Medical_Claims,Test weighted PMPM and exception detection

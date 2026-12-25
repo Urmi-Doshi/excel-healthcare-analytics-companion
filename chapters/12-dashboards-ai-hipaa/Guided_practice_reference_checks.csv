@@ -1,0 +1,8 @@
+﻿practice_id,check,actual,expected,status
+27,weighted PMPM,225.0,225,PASS
+27,combined denial rate,0.07142857142857142,0.07142857142857142,PASS
+28,combined PMPM,225.0,225,PASS
+28,combined denial rate,0.1,0.1,PASS
+28,unweighted rates,0.14444444444444446,0.14444444444444446,PASS
+F4,B denied and paid,"(1, 350)","(1, 350)",PASS
+F4,C count and paid,"(0, 0)","(0, 0)",PASS

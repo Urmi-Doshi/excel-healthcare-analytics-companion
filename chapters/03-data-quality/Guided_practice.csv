@@ -1,0 +1,4 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+3,04,Normalize a directory without overwriting it,04,P01 is the only OK row. P02 lacks specialty; the two P03 rows share a key. There are 3 review rows and 1 repeated key.,Reference results checked separately; native Excel and AI execution pending
+3,05,Quantify the cost of a potential duplicate,05,"Raw paid = $300. Flagged rows = 2, flagged amount = $160. Authorized corrected total = $220, difference = $80. Flagged amount is not the same as the correction.",Reference results checked separately; native Excel and AI execution pending
+3,F5,Inspect formula errors before suppressing them,Foundational drill,A $100 and D $0 are valid; B has zero exposure and C has a nonnumeric paid amount. Raw formulas show #DIV/0! and #VALUE! on B and C. Two valid ratios and two review records.,Reference results checked separately; native Excel and AI execution pending

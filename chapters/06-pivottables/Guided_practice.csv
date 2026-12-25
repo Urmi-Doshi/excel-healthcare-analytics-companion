@@ -1,0 +1,4 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+6,12,Build a PivotTable and prove its counts,12,"All: Jan 2, Feb 3, Mar 1; grand total 6. F1: Jan 1, Feb 2, Mar 0 (may be omitted); F2: Jan 1, Feb 1, Mar 1.",Reference results checked separately; native Excel and AI execution pending
+6,13,Separate denial frequency from denial rate,13,Overall denial rate 3/6 = 50%. Coding share of denials 2/3 = 66.67%; eligibility 1/3 = 33.33%. Plan A denial rate 2/3; B 1/3.,Reference results checked separately; native Excel and AI execution pending
+6,F3,"Refresh, filter and reconcile a PivotTable",Foundational drill,Initial total $500. After adding March and refreshing: $800. February only = $200.,Reference results checked separately; native Excel and AI execution pending

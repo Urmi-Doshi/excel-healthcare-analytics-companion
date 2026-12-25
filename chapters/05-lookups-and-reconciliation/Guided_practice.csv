@@ -1,0 +1,4 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+5,09,Test a composite eligibility key,09,"M1/Feb = 1 MATCH; M1/Mar = 0 MISSING; M2/Feb = 2 MULTIPLE. One exact match, two review rows.",Reference results checked separately; native Excel and AI execution pending
+5,10,VLOOKUP and XLOOKUP with an explicit uniqueness guard,10,P1 Primary; P2 REVIEW (2 matches); P4 REVIEW (0 matches); P3 Dermatology. Two unique matches; both lookup methods agree where supported.,Reference results checked separately; native Excel and AI execution pending
+5,11,Reconcile signed payment differences,11,"Signed differences $20, $200, −$20, $0. Expected $450; paid $250; net difference $200; absolute difference $240; denied difference $200.",Reference results checked separately; native Excel and AI execution pending

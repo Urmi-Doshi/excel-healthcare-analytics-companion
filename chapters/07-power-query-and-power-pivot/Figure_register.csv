@@ -1,0 +1,5 @@
+﻿figure,caption,asset,source,pixels_w,pixels_h,width_in,height_in,effective_ppi,print_target
+Figure 7.1,Figure 7.1. Append monthly files.,N21,Conceptual Power Query append flow; V2 data package and Case 14 controls.,2400,700,5.3,1.55,453,PASS
+Figure 7.2,Figure 7.2. Append reconciliation: sample months.,N22,"Saved solution workbook: MegaStar_V4_Part_II_Solutions.xlsx, C14_Append, columns A, B, C, rows 2–4. Values reformatted for print; not a native Excel screenshot.",2400,898,5.3,1.98,453,PASS
+Figure 7.3,Figure 7.3. Merge without multiplying claims.,N23,Conceptual workflow; not an Excel or AI interface screenshot.,2400,930,5.3,2.05,453,PASS
+Figure 7.4,Figure 7.4. Data Model relationships.,N24,Conceptual workflow; not an Excel or AI interface screenshot.,2400,995,5.3,2.2,453,PASS

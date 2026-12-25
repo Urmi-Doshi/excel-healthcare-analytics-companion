@@ -1,0 +1,4 @@
+﻿figure,caption,asset,source,pixels_w,pixels_h,width_in,height_in,effective_ppi,print_target
+Figure 13.1,Figure 13.1. Capstone architecture: preserve grain.,N33,Conceptual workflow; not an Excel or AI interface screenshot.,2400,995,5.3,2.2,453,PASS
+Figure 13.2,Figure 13.2. Highlight review rows.,N13,Conceptual workflow; not an Excel or AI interface screenshot.,2400,830,5.3,1.83,453,PASS
+Figure 13.3,"Figure 13.3. Integrated capstone KPI panel, threshold review flags and chart-source table, rendered from the companion workbook.",Retained,Retained V8.5 workbook illustration,1872,2682,4.65,6.66,403,PASS

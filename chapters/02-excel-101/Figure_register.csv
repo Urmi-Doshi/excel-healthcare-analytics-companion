@@ -1,0 +1,8 @@
+﻿figure,caption,asset,source,pixels_w,pixels_h,width_in,height_in,effective_ppi,print_target
+Figure 2.1,Figure 2.1. Navigate a workbook.,N01,Conceptual workflow; not an Excel or AI interface screenshot.,2400,765,5.3,1.69,453,PASS
+Figure 2.2,Figure 2.2. Three layers of a workbook.,N02,Conceptual workflow; not an Excel or AI interface screenshot.,2400,700,5.3,1.55,453,PASS
+Figure 2.3,Figure 2.3. Value versus display.,N03,Conceptual teaching example; synthetic values.,2400,940,5.3,2.08,453,PASS
+Figure 2.4,Figure 2.4. Member table: sample records.,N04,"Saved solution workbook: MegaStar_V3_Part_I_Solutions.xlsx, Members, columns A, B, C, D, E, rows 2–5. Values reformatted for print; not a native Excel screenshot.",2400,940,5.3,2.08,453,PASS
+Figure 2.5,Figure 2.5. Filter and sort safely.,N05,Conceptual workflow; not an Excel or AI interface screenshot.,2400,700,5.3,1.55,453,PASS
+Figure 2.6,Figure 2.6. Census worksheet excerpt; date and facility controls appear at right. Rendered from the companion workbook.,Retained,Retained V8.5 workbook illustration,1740,372,5.3,1.13,328,PASS
+Figure 2.7,Figure 2.7. Enrollment reconciliation.,R02,"Saved solution workbook: MegaStar_V3_Part_I_Solutions.xlsx, Enrollment, columns A, B, C, D, rows 2–5. Values reformatted for print; not a native Excel screenshot.",2400,1014,5.3,2.24,453,PASS

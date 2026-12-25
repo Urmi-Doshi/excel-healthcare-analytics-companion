@@ -1,0 +1,61 @@
+﻿id,section,prompt,check_before_you_trust_it
+P01,H.1 Understand a workbook,"Describe each sheet in this workbook: what one row represents, the key columns, and how the sheets relate to each other.",Open two sheets yourself and confirm the stated row grain and keys.
+P02,H.1 Understand a workbook,"List every formula on [sheet] that refers to another sheet, and explain what each one pulls in.",Click two of the listed cells and trace precedents to confirm.
+P03,H.1 Understand a workbook,Which cells on [sheet] are typed inputs and which are calculated? Point out any typed number that looks as if it should be a formula.,Change one input and confirm that the outputs it names actually move.
+P04,H.1 Understand a workbook,"Trace how the value in [cell] is calculated, step by step, back to the source data.",Recalculate the value by hand or with a separate SUMIFS.
+P05,H.1 Understand a workbook,"Summarize what [table] contains: row count, date range, distinct counts for [key columns], and blank or unusual values.",Compare the row count and date range with the status bar or MIN/MAX.
+P06,H.1 Understand a workbook,"Suggest a short README for this workbook: purpose, sources, refresh steps, owner and known limits.","Remove anything the AI could not know, such as owners or refresh dates it invented."
+P07,H.2 Write formulas,"Write a formula for [column] that returns [result] when [condition], and [other result] otherwise. Explain each argument.",Test it on one row where the condition is true and one where it is false.
+P08,H.2 Write formulas,Write an exact-match lookup that returns [field] from [lookup table] for each [key]. Return a visible flag when the key is missing or appears more than once.,Look up one missing key and one duplicate key and confirm both are flagged.
+P09,H.2 Write formulas,Write SUMIFS and COUNTIFS formulas that total [measure] and count rows by [category] and [period].,Confirm that the totals across all categories equal the grand total.
+P10,H.2 Write formulas,"Calculate completed age in years on [as-of date] from [birth date], and flag blank, text or future dates.","Test birthdays one day before, on and after the as-of date."
+P11,H.2 Write formulas,"Classify [value] into the bands [band list], with a separate flag for blank or negative values.","Test each boundary value exactly, for example 17, 18, 64 and 65."
+P12,H.2 Write formulas,"Rewrite this formula so it is easier to read and audit, without changing its results: [formula].",Compare old and new results on every row; any difference is a failure.
+P13,H.3 Explain and document formulas,Explain this formula in plain English for a new analyst: [formula].,Check the explanation against two rows of real output.
+P14,H.3 Explain and document formulas,"What does this formula return at the boundaries: zero, blank, text, negative values and duplicates? [formula]",Enter each boundary case in a test row and compare.
+P15,H.3 Explain and document formulas,Write a one-line comment for each calculated column on [sheet] that states its definition and source.,Confirm that each definition matches the written KPI specification.
+P16,H.3 Explain and document formulas,"Create a data dictionary for [table]: column, data type, meaning, allowed values and example.",Check allowed values against a distinct list of each column.
+P17,H.3 Explain and document formulas,Explain the difference between these two formulas and when each gives a different answer: [formula A] and [formula B].,Build the example it gives and confirm the answers differ as described.
+P18,H.3 Explain and document formulas,Document the steps in this calculation as a numbered procedure another analyst could follow.,Have someone follow the steps and reach the same number.
+P19,H.4 Debug errors,Cells in [column] show #N/A. Find every cause and propose fixes that keep genuinely missing keys visible.,Count #N/A before and after; any remaining ones should be true misses.
+P20,H.4 Debug errors,This formula returns #VALUE! in some rows: [formula]. Identify the rows and the cause.,"Check the cited rows for text numbers, text dates or spaces."
+P21,H.4 Debug errors,A total on [sheet] does not match the source total. List the likely causes and the checks that would confirm each.,Run the suggested checks before accepting any explanation.
+P22,H.4 Debug errors,"Find numbers and dates in [table] that are stored as text, and suggest a safe conversion.",Confirm converted values with ISNUMBER and a spot check.
+P23,H.4 Debug errors,Find circular references and explain how to remove them without changing the intended result.,Confirm Excel no longer reports a circular reference and results are unchanged.
+P24,H.4 Debug errors,This SUMIFS returns zero although matching rows exist: [formula]. Explain why.,"Check criteria spelling, spaces, data types and range sizes."
+P25,H.5 Clean and validate data,"List every data-quality problem in [table]: blanks, duplicates, invalid dates, text numbers, impossible values and inconsistent codes.",Verify each reported problem on its row; add any it missed.
+P26,H.5 Clean and validate data,Find exact duplicate rows and rows that share [key] but differ in other fields. Flag them; do not delete anything.,Confirm the two groups are kept separate and nothing was removed.
+P27,H.5 Clean and validate data,"Standardize [column] (spacing, capitals, codes) in a new column, keeping the original.",Compare distinct values before and after; nothing should merge unexpectedly.
+P28,H.5 Clean and validate data,Propose validation rules for [table] that would stop the problems you found from coming back.,Try entering one invalid value to confirm the rule blocks it.
+P29,H.5 Clean and validate data,Build a control table that reconciles row counts and [measure] totals before and after cleaning.,Confirm that every row and dollar is accounted for.
+P30,H.5 Clean and validate data,"Write a short cleaning log: each change, the rule used, the rows affected and who should review.",Check the counts in the log against the data.
+P31,H.6 Summarize with PivotTables and charts,"Propose a PivotTable layout (rows, columns, values, filters) to show [measure] by [category] and [period].",Confirm the PivotTable grand total equals the source total.
+P32,H.6 Summarize with PivotTables and charts,"Build a summary of [measure] by [category] that shows both the count and the rate, with the numerator and denominator.",Recalculate one rate by hand from its numerator and denominator.
+P33,H.6 Summarize with PivotTables and charts,"Which chart best shows [comparison or trend] for this audience: [audience]? Explain why, and what to avoid.","Check that axis labels, units and starting points are honest."
+P34,H.6 Summarize with PivotTables and charts,Create a chart of [measure] by [period] with a clear title that states the finding.,Confirm the title’s claim matches the plotted numbers.
+P35,H.6 Summarize with PivotTables and charts,Explain how to make this summary refresh correctly when new rows are added.,Add a test row and refresh; confirm the total changes.
+P36,H.6 Summarize with PivotTables and charts,"Point out anything in this summary that could mislead a reader, such as small denominators or mixed periods.",Check flagged items against the source counts.
+P37,H.7 Power Query and the Data Model,Write the Power Query steps to append [tables] into one table. Flag any column names or types that do not match.,Compare row counts and totals before and after the append.
+P38,H.7 Power Query and the Data Model,"Write the Power Query steps to merge [table A] with [table B] on [key], keeping all rows from [table A].",Confirm the row count is unchanged and count unmatched keys.
+P39,H.7 Power Query and the Data Model,"Check whether [key] is unique in [lookup table] before a merge, and explain what happens if it is not.",Count duplicate keys yourself before trusting the merge.
+P40,H.7 Power Query and the Data Model,Write a measure for [rate] that divides [numerator] by [denominator] and returns blank when the denominator is zero.,Test one category by hand and one with a zero denominator.
+P41,H.7 Power Query and the Data Model,Describe the relationships these tables need in the Data Model so that [measure] can be sliced by [dimension].,Check that slicing by the dimension gives totals that add up.
+P42,H.7 Power Query and the Data Model,Explain each step in this query in plain English: [query steps].,Step through the query yourself and compare row counts at each step.
+P43,H.8 Healthcare measures,"Calculate paid PMPM by [plan] from [claims table] and [enrollment table], and explain why an average of plan PMPMs would be wrong.",Confirm overall PMPM equals total paid ÷ total member months.
+P44,H.8 Healthcare measures,"Calculate [measure] rate as numerator ÷ denominator, listing exclusions and the period, and show the counts behind the rate.",Check the denominator against the measure definition.
+P45,H.8 Healthcare measures,"Calculate length of stay and average length of stay for discharged stays, flagging reversed or missing dates.",Test a same-day stay and a stay with no discharge date.
+P46,H.8 Healthcare measures,Identify 30-day readmissions from [stays table] using index and readmission rules you state explicitly.,Check boundary cases of day 30 and day 31.
+P47,H.8 Healthcare measures,Calculate days in accounts receivable and the share of AR over 90 days from [AR table].,Reconcile the aging buckets to the total AR balance.
+P48,H.8 Healthcare measures,"Compare [measure] across [groups] and say which differences may be due to case mix, small numbers or data completeness.",Check group sizes before reporting any difference.
+P49,H.9 Dashboards and reporting,"Design a one-page dashboard for [audience] that answers [decision]: list the KPIs, their definitions and a layout.",Confirm every KPI has a written definition and source.
+P50,H.9 Dashboards and reporting,Write a control panel that checks each dashboard KPI against an independent source total and shows PASS or REVIEW.,Break one source value deliberately and confirm REVIEW appears.
+P51,H.9 Dashboards and reporting,"Draft a short narrative for this dashboard that states what changed, by how much, and what is not yet known.",Check every number in the narrative against the dashboard.
+P52,H.9 Dashboards and reporting,Suggest how to show small denominators or suppressed cells so readers do not over-interpret them.,Confirm no cell below the suppression threshold is shown.
+P53,H.9 Dashboards and reporting,Rewrite these KPI labels so a non-analyst understands them without a glossary: [labels].,Make sure the new labels still match the definitions.
+P54,H.9 Dashboards and reporting,"List the questions an executive is likely to ask about this dashboard, and where in the workbook each answer is.",Follow two of the pointers to confirm they lead to the answer.
+P55,"H.10 Audit results, including AI results","Check every figure in [summary] against the source totals and definitions. List errors, likely causes and corrected values; say so when a cause cannot be determined.",Recalculate each figure independently.
+P56,"H.10 Audit results, including AI results","Review this AI-generated formula for errors, edge cases and hidden assumptions: [formula].",Test the edge cases it lists and any it missed.
+P57,"H.10 Audit results, including AI results",Compare these two versions of [sheet] and list every changed formula and value.,Spot-check three listed changes.
+P58,"H.10 Audit results, including AI results","Identify any part of this analysis that relies on data, definitions or results not present in the workbook.",Remove or source every unsupported claim.
+P59,"H.10 Audit results, including AI results",Write the reconciliation checks a reviewer should run before this report is released.,Run the checks and record the results.
+P60,"H.10 Audit results, including AI results",Explain what changed in the workbook during this session and how to undo each change.,Confirm against the workbook’s version history.

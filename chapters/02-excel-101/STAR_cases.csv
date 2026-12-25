@@ -1,0 +1,3 @@
+﻿Case_ID,Chapter,Scenario,Data,Planned_Acceptance
+2,2,Hospital census,Encounters; Facilities,Count active stays on a specified date
+3,2,Enrollment,Members; Eligibility,Member months by plan

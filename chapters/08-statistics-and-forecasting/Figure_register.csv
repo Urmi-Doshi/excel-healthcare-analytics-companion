@@ -1,0 +1,6 @@
+﻿figure,caption,asset,source,pixels_w,pixels_h,width_in,height_in,effective_ppi,print_target
+Figure 8.1,Figure 8.1. Hospital length of stay.,R06,"Saved solution workbook: MegaStar_V4_Part_II_Solutions.xlsx, C16_Stats, columns A, B, rows 2–7. Values reformatted for print; not a native Excel screenshot.",2400,1172,5.3,2.59,453,PASS
+Figure 8.2,Figure 8.2. Length-of-stay distribution (n = 101).,N25,"Saved MegaStar_V4_Part_II_Solutions.xlsx, C06_LOS D2:D102; unadjusted synthetic encounter counts.",2385,1260,5.3,2.8,450,PASS
+Figure 8.3,Figure 8.3. Chronological forecast validation.,N26,Conceptual workflow; not an Excel or AI interface screenshot.,2400,839,5.3,1.85,453,PASS
+Figure 8.4,Figure 8.4. Forecast evaluation from the Part II solution.,Retained,Retained V8.5 workbook illustration,1788,300,5.25,0.88,341,PASS
+Figure 8.5,Figure 8.5. Beginner forecast: holdout and next period.,N27,"Saved MegaStar_V8.1_Everyday_Labs_Solutions.xlsx, Forecast_Lab A2:B7 and E2:E4. Synthetic perfectly linear teaching example.",2385,1260,5.3,2.8,450,PASS

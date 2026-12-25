@@ -1,0 +1,5 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+9,18,Audit the readmission window at its boundaries,18,"Return flags 1,0,0,0,1. Two eligible unplanned returns among five index stays = 40%.",Reference results checked separately; native Excel and AI execution pending
+9,19,Keep cancellation out of the no-show denominator,19,"Two no-shows, four eligible appointments, 50% no-show rate. Completed-appointment mean wait = (8+16)/2 = 12 days.",Reference results checked separately; native Excel and AI execution pending
+9,20,Threshold flags are not clinical predictions,20,"Scores 0.75, 0.50, 1.00, 0.25. At 0.75, 2 flags (50%), mean 0.625. At 1.00, 1 flag (25%).",Reference results checked separately; native Excel and AI execution pending
+9,F8,Count covered days rather than adding overlapping fills,Foundational drill,"The first two fills cover days 1–17; the third covers days 21–25. Covered days = 22; simplified PDC = 73.33%. Adding supply days gives 25/30 = 83.33%, which double-counts the overlap.",Reference results checked separately; native Excel and AI execution pending

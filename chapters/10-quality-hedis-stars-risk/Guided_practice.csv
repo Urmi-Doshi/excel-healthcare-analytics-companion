@@ -1,0 +1,4 @@
+﻿chapter,practice_id,title,related_STAR_case,expected_result,validation_status
+10,21,Respect exclusions before identifying care gaps,21,"Denominator 3, numerator 1, gaps 2 (M2, M5), rate 33.33%. M3 and M4 do not contribute to either numerator or denominator.",Reference results checked separately; native Excel and AI execution pending
+10,22,Make provider scorecards denominator-aware,22,"P1 80%, P2 100%, P3 blank, P4 70%. Overall 23/31 = 74.19%; unweighted 83.33%. P4 has 6 gaps; P1 has 2.",Reference results checked separately; native Excel and AI execution pending
+10,23,Calculate the minimum completions for a target,23,"At 80%, additional completions 2,2,0,blank. At 90%, additions 12,4,0,blank. Demo A would need 86 of 95 at 90%.",Reference results checked separately; native Excel and AI execution pending

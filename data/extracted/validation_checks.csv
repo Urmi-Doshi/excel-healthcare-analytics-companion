@@ -1,0 +1,91 @@
+Check,Status
+Full unique Members,PASS
+Full unique Providers,PASS
+Full unique Facilities,PASS
+Full unique Medical_Claims,PASS
+Full unique Pharmacy_Claims,PASS
+Full unique Encounters,PASS
+Full unique Appointments,PASS
+Full unique Denials,PASS
+Full unique Experience,PASS
+Full unique Risk,PASS
+Full unique Finance,PASS
+Full unique Eligibility,PASS
+Full unique Quality,PASS
+Full Members.PCP_ID foreign key,PASS
+Full Eligibility.Member_ID foreign key,PASS
+Full Providers.Facility_ID foreign key,PASS
+Full Medical_Claims.Member_ID foreign key,PASS
+Full Medical_Claims.Provider_ID foreign key,PASS
+Full Medical_Claims.Facility_ID foreign key,PASS
+Full Medical_Claims.Encounter_ID foreign key,PASS
+Full Pharmacy_Claims.Member_ID foreign key,PASS
+Full Encounters.Member_ID foreign key,PASS
+Full Encounters.Facility_ID foreign key,PASS
+Full Appointments.Member_ID foreign key,PASS
+Full Appointments.Provider_ID foreign key,PASS
+Full Quality.Member_ID foreign key,PASS
+Full Quality.Provider_ID foreign key,PASS
+Full Risk.Member_ID foreign key,PASS
+Full Denials.Claim_ID foreign key,PASS
+Full Experience.Member_ID foreign key,PASS
+Full Experience.Provider_ID foreign key,PASS
+Full payment bounds,PASS
+Full denied claim exact coverage,PASS
+Full quality flags,PASS
+Full service month eligibility,PASS
+Full encounter dates,PASS
+Full raw provider duplicate,PASS
+Full raw claim duplicate,PASS
+Full raw planted exceptions,PASS
+Practice unique Members,PASS
+Practice unique Providers,PASS
+Practice unique Facilities,PASS
+Practice unique Medical_Claims,PASS
+Practice unique Pharmacy_Claims,PASS
+Practice unique Encounters,PASS
+Practice unique Appointments,PASS
+Practice unique Denials,PASS
+Practice unique Experience,PASS
+Practice unique Risk,PASS
+Practice unique Finance,PASS
+Practice unique Eligibility,PASS
+Practice unique Quality,PASS
+Practice Members.PCP_ID foreign key,PASS
+Practice Eligibility.Member_ID foreign key,PASS
+Practice Providers.Facility_ID foreign key,PASS
+Practice Medical_Claims.Member_ID foreign key,PASS
+Practice Medical_Claims.Provider_ID foreign key,PASS
+Practice Medical_Claims.Facility_ID foreign key,PASS
+Practice Medical_Claims.Encounter_ID foreign key,PASS
+Practice Pharmacy_Claims.Member_ID foreign key,PASS
+Practice Encounters.Member_ID foreign key,PASS
+Practice Encounters.Facility_ID foreign key,PASS
+Practice Appointments.Member_ID foreign key,PASS
+Practice Appointments.Provider_ID foreign key,PASS
+Practice Quality.Member_ID foreign key,PASS
+Practice Quality.Provider_ID foreign key,PASS
+Practice Risk.Member_ID foreign key,PASS
+Practice Denials.Claim_ID foreign key,PASS
+Practice Experience.Member_ID foreign key,PASS
+Practice Experience.Provider_ID foreign key,PASS
+Practice payment bounds,PASS
+Practice denied claim exact coverage,PASS
+Practice quality flags,PASS
+Practice service month eligibility,PASS
+Practice encounter dates,PASS
+Practice raw provider duplicate,PASS
+Practice raw claim duplicate,PASS
+Practice raw planted exceptions,PASS
+Finance reconciles 2025-01-01,PASS
+Finance reconciles 2025-02-01,PASS
+Finance reconciles 2025-03-01,PASS
+Finance reconciles 2025-04-01,PASS
+Finance reconciles 2025-05-01,PASS
+Finance reconciles 2025-06-01,PASS
+Finance reconciles 2025-07-01,PASS
+Finance reconciles 2025-08-01,PASS
+Finance reconciles 2025-09-01,PASS
+Finance reconciles 2025-10-01,PASS
+Finance reconciles 2025-11-01,PASS
+Finance reconciles 2025-12-01,PASS

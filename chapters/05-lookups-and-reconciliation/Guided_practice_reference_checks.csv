@@ -1,0 +1,5 @@
+﻿practice_id,check,actual,expected,status
+09,composite match counts,"[1, 0, 2]","[1, 0, 2]",PASS
+10,guarded results,"['Primary', 'REVIEW', 'REVIEW', 'Dermatology']","['Primary', 'REVIEW', 'REVIEW', 'Dermatology']",PASS
+11,signed differences,"[20, 200, -20, 0]","[20, 200, -20, 0]",PASS
+11,"expected,paid,net,absolute,denied","(450, 250, 200, 240, 200)","(450, 250, 200, 240, 200)",PASS

@@ -1,0 +1,6 @@
+﻿practice_id,check,actual,expected,status
+01,total months,400,400,PASS
+01,total paid,90000,90000,PASS
+01,weighted PMPM,225.0,225,PASS
+01,mean plan rates,250.0,250,PASS
+01,exposure sensitivity,128.57142857142858,128.57142857142858,PASS

@@ -1,0 +1,8 @@
+dashboard,test,observed
+Dash_Clinical,Invalid selection,"[['#N/A'], ['#N/A'], ['#N/A']]"
+Dash_Quality,Invalid selection,"[['#N/A'], ['#N/A'], ['#N/A']]"
+Dash_Finance,Invalid selection,"[['#N/A'], ['#N/A'], ['#N/A']]"
+Executive,Invalid selection,"[[''], [''], ['']]"
+Capstone,Invalid selection,"[[''], [''], ['']]"
+Executive,Zero member months,[['']]
+Capstone,Zero member months,[['']] / [['Not calculable']]
